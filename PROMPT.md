@@ -1,11 +1,6 @@
 # Kickoff prompt
 
-<!--
-  For the human: set the target below (any span from 0:00), then start your agent in this repository with
-  "Read PROMPT.md and follow it." (or paste this whole file as the first message).
--->
-
-**TARGET: 0:00 – 0:24**
+**TARGET: the entire supplied `bad_apple_original.mp4`, from 0:00 through its final frame.**
 
 ---
 
