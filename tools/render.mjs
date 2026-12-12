@@ -3,6 +3,7 @@
 //   node tools/render.mjs stills --times 1,2.5,7 [--view final|bts] [--out tmp_out/stills] [--query lab=NAME]
 //   node tools/render.mjs video --from 0 --to 24 [--fps 30] [--view final|bts] [--out tmp_out/final.mp4] [--samples 10]
 //   --tweak "(f, t, T) => { f.hero.hat.visible = false; }": run after each shot has posed the film (debugging)
+import { frameCount, source } from './span.mjs';
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
@@ -46,6 +47,7 @@ async function grab(t) {
 
 function ffmpeg(args) {
   const p = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...args], { stdio: ['pipe', 'inherit', 'inherit'] });
+  p.on('close', code => { if (code !== 0) process.exitCode = 1; });
   return p;
 }
 
@@ -65,7 +67,7 @@ if (mode === 'stills') {
   }
 } else if (mode === 'video') {
   const fps = Number(opt('fps', 30));
-  const from = Number(opt('from', 0)), to = Number(opt('to', 24));
+  const from = Number(opt('from', 0)), to = Number(opt('to') ?? await frameCount(source) / 30);
   const out = opt('out', `tmp_out/${view}.mp4`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   const p = ffmpeg(['-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(fps), '-i', '-',

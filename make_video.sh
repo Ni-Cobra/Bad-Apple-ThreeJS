@@ -4,14 +4,14 @@
 #
 #   ./make_video.sh "Your title"             render both passes, score them and compose the video
 #   ./make_video.sh "Your title" --reuse     keep the passes already rendered in tmp_out/ (just re-compose)
-#   ./make_video.sh --to 30 "Your title"     the first 30 seconds (the default, TO below, is the whole staged film)
+#   ./make_video.sh --to 30 "Your title"     the first 30 seconds (default is the whole source video)
 #
 # The title goes under "recreated in 3D with Three.js" (for example the credits); it may be left out.
 # Renders take several minutes: both passes run at the same time on the CPU. Intermediate files go in tmp_out/.
 set -euo pipefail
 cd "$(dirname "$0")"
 
-TO=24              # where the recreation ends: keep it at PROMPT.md's target end (or pass --to)
+TO=""
 TITLE=""
 REUSE=0
 while [ $# -gt 0 ]; do
@@ -46,6 +46,7 @@ fi
 [ -f bad_apple_original.mp4 ] || die "bad_apple_original.mp4 is missing (the original video: comparison and soundtrack). Fetch it with:
   .venv/bin/pip install yt-dlp && .venv/bin/yt-dlp -f 230+140 --merge-output-format mp4 -o bad_apple_original.mp4 https://www.youtube.com/watch?v=FtutLA63Cp8"
 
+TO=$(node tools/span.mjs ${TO:+"$TO"})
 mkdir -p tmp_out deliverable
 
 # ---- the two passes: the film, and behind the scenes ----
@@ -69,6 +70,7 @@ render_passes() {
 }
 
 if [ $REUSE = 1 ] && [ -f tmp_out/final.mp4 ] && [ -f tmp_out/bts.mp4 ]; then
+  node tools/span.mjs "$TO" tmp_out/final.mp4 tmp_out/bts.mp4 >/dev/null
   say "Reusing tmp_out/final.mp4 and tmp_out/bts.mp4"
 else
   say "Rendering 0 - ${TO} s, the film and behind the scenes (several minutes)..."

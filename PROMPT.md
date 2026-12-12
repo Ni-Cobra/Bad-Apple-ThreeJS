@@ -5,7 +5,7 @@
 ---
 
 You are recreating the *Bad Apple!!* shadow-art music video in **true 3D** with Three.js, in this repository, for
-the span given by TARGET above. The engine, tools and delivery pipeline are ready; the scene is empty. Every
+the span given by TARGET above. The engine, tools and delivery pipeline are ready; the starting scene is empty. Every
 character, prop, camera move and transition in that span is yours to model, stage and animate.
 
 The finished film must be a real 3D production: a world of modeled, rigged characters filmed by a moving
@@ -35,36 +35,20 @@ any other angle too.
 
 - Every beat of the TARGET span, in the original's order and timing: each character and prop, each camera move,
   palette inversion and transition.
-- Motion that flows: performances on motion curves, characters bopping on the song's beat, and no snapping from
-  pose to pose.
-- `./make_video.sh --to <TARGET end, in seconds> "TITLE"` builds `deliverable/bad_apple_3d.mp4`: the original and
-  yours side by side, the behind-the-scenes view and the running score. Set `TO` in `make_video.sh` to the target
-  end.
+- Motion that flows: performances on motion curves, with musical accents, deliberate holds and abrupt moves where the source calls for them.
+- `./make_video.sh "TITLE"` builds `deliverable/bad_apple_3d.mp4`: the original and
+  yours side by side, the behind-the-scenes view and the running score. The default end comes from the source video stream. Use `--to SECONDS` for a partial build.
 - `docs/STORYBOARD.md`: the world layout (where everyone is in one world) and a beat table: time, what the
   original shows, how you stage it in 3D.
 - `docs/STATUS.md`: the latest full-pass score (mean, median, the weakest seconds), known issues, and the
   experiments you rejected and why.
 
-## How to work
+## Production and acceptance
 
-1. **Set up** (README.md): the npm packages, Chromium, `.venv`, and `bad_apple_original.mp4` at the root. Check
-   that `tools/cmp.sh smoke 0 1` runs.
-2. **Read** `docs/ENGINE.md` (how the engine works, every tool) and `docs/ADVICE.md` (lessons from an earlier
-   attempt: they will save you days).
-3. **Study the target span** on contact sheets (`tools/py/sheet.py`, 10 fps, then 30 fps for fast beats) and write
-   `docs/STORYBOARD.md`. List every beat that can be read two ways (front or back, falling or a camera rising,
-   what an object is) with your reading of it.
-4. **Checkpoint:** show the human the storyboard and the ambiguous beats and wait for answers before building
-   those. If no human is available, take the most literal reading and write it down.
-5. **Model the characters** in `src/characters/` from measured proportions. Give each a turntable in
-   `src/shots/labs.js` and check it from all sides in the behind-the-scenes look.
-6. **Stage shot by shot** in `src/shots/shots.js`. Loop with `tools/cmp.sh` and `tools/py/pair.py`: framing first,
-   then the model. Solve camera keys with `tools/tune.mjs` once the pose roughly matches, constrained to the move
-   the original makes.
-7. **Animate** with `flow()` curves timed on full-rate sheets (`tools/pairsheet.sh`), and check the peaks with
-   `tools/motion.mjs`.
-8. **Render and score** the whole span at milestones (every 6 – 12 s of film), update `docs/STATUS.md`, and show
-   the human the strips and sheets for review. Commit at each milestone.
+Follow [the production workflow](docs/WORKFLOW.md). Review the reference with sound, plan the film, then
+block complete sequences before detailing their models and motion. Temporary articulated 3D stand-ins
+are allowed during blocking. Replace all of them before accepting a sequence.
 
-You are done when the whole TARGET span is staged, `make_video.sh` builds the deliverable, every character holds
-up on its turntable, the motion has been reviewed on full-rate sheets, and `docs/STATUS.md` has the final score.
+Finish when the target is fully staged, every character passes turntable inspection, contacts and transitions
+are verified, continuous motion has been reviewed against the original and the delivery build covers the
+target through its last frame. Document the review method, remaining limitations and full score in STATUS.

@@ -86,6 +86,15 @@ if (opt('search')) {
     for (const k of Object.keys(steps)) steps[k] /= 2;
     console.log('round', round, fmt(best));
   }
+  if (argv.includes('--look') && times.length === 1) {
+    const { x, y, z, tx, ty, tz } = best.p;
+    const distance = Math.hypot(tx - x, ty - y, tz - z);
+    if (distance > 0) {
+      const target = [x + (tx - x) / distance, y + (ty - y) / distance, z + (tz - z) / distance];
+      const key = [x, y, z, ...target].map(v => +v.toFixed(4));
+      console.log(`  [${times[0]}, [${key.join(', ')}]],`);
+    }
+  }
 } else {
   const results = [];
   for (const p of combos) results.push(await score(p));

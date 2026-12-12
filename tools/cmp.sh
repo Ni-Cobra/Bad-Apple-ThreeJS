@@ -1,20 +1,17 @@
 #!/usr/bin/env bash
-# The review loop in one command: render stills at the given times, build an original-vs-render strip and a
-# disagreement map, and print the per-frame agreement with the original.
-#   tools/cmp.sh NAME t1 t2 ...   ->  tmp_out/cmp/NAME/ (stills), tmp_out/cmp/NAME.png (strip), tmp_out/cmp/NAME_diff.png
+# Targeted stills. See docs/TOOLS.md for the individual image utilities.
 set -euo pipefail
-N=$1; shift
-T=$(echo "$@" | tr ' ' ',')
+N=${1:-}
+[[ "$N" =~ ^[a-zA-Z0-9_-]+$ ]] || { echo "Usage: tools/cmp.sh NAME [--crop x0 y0 x1 y1] t1 ..." >&2; exit 1; }
+shift
 D=tmp_out/cmp/$N
-rm -rf "$D"; mkdir -p tmp_out/cmp
-node tools/render.mjs stills --times "$T" --out "$D" 2>&1 | grep -v "^tmp_out/\|GL Driver" || true
-.venv/bin/python tools/py/seq.py bad_apple_original.mp4 "$D" "tmp_out/cmp/$N.png" "$@"
-.venv/bin/python tools/py/diff.py "$D" "tmp_out/cmp/${N}_diff.png" "$@"
-.venv/bin/python - "$D" "$@" <<'PY'
-import sys; sys.path.insert(0, 'tools/py')
-from compare import orig_frame, agree
-from PIL import Image
-d = sys.argv[1]
-print('  '.join(f"{t:.2f}:{agree(orig_frame('bad_apple_original.mp4', t), Image.open(f'{d}/final_{t:.2f}.png').convert('L').resize((320, 240))):.3f}"
-                for t in map(float, sys.argv[2:])))
-PY
+mkdir -p "$D"
+if [[ ${1:-} == --crop ]]; then
+  shift
+  .venv/bin/python tools/py/crop.py "${D}_crop.png" 4 "$@"
+  shift 4
+fi
+T=$(IFS=,; echo "$*")
+node tools/render.mjs stills --times "$T" --out "$D" 2>&1 | sed '/^tmp_out\//d; /GL Driver/d'
+.venv/bin/python tools/py/seq.py bad_apple_original.mp4 "$D" "$D.png" "$@"
+.venv/bin/python tools/py/diff.py "$D" "${D}_diff.png" "$@"

@@ -176,6 +176,7 @@ for i in range(n):
     ff.stdin.write(im.tobytes())
     if i % 150 == 0: print(f'\rframe {i}/{n}', end='', file=sys.stderr)
 ff.stdin.close()
-ff.wait()
+if ff.wait():
+    raise SystemExit("FFmpeg composition failed")
 os.remove(lbl_path)
 print(f'\nwrote {out}', file=sys.stderr)

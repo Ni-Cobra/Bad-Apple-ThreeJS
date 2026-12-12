@@ -115,44 +115,4 @@ its line of sight. This view is how anyone checks that the film is real 3D: char
 shaded look. Add one for every character and major prop: it is where proportions and the model's other sides get
 checked.
 
-## Tools
-
-Everything runs headless (Playwright + Chromium + ffmpeg). Without a GPU, Chromium renders on the CPU: a still
-takes about a second, a full pass several minutes.
-
-| Command | What it does |
-| --- | --- |
-| `node tools/server.mjs 8080` | Browser preview: `/?play` (click for audio), `/?t=9.5`, `/?t=9.5&view=bts`, `/?lab=NAME&t=1` |
-| `node tools/render.mjs stills --times 1,2.5 [--view bts] [--query lab=NAME] --out DIR` | Render instants to PNG (`final_<t>.png`) |
-| `node tools/render.mjs video --from A --to B [--view bts] --out F.mp4` | Render a span |
-| `node tools/render.mjs stills ... --tweak "(f, t, T) => { ... }"` | Render with a change applied after the shot (debugging) |
-| `tools/cmp.sh NAME t1 t2 ...` | **The review loop:** stills, an original-over-render strip, a disagreement map, per-frame agreement (`tmp_out/cmp/`) |
-| `.venv/bin/python tools/py/pair.py tmp_out/cmp/NAME OUT.png t1 t2` | Large original / render / disagreement triples |
-| `.venv/bin/python tools/py/sheet.py OUT.png COLS WIDTH t1 t2 ...` | Labeled contact sheet of the original |
-| `.venv/bin/python tools/py/crop.py OUT.png COLS x0 y0 x1 y1 t1 t2 ...` | Crops of the original at full resolution |
-| `.venv/bin/python tools/py/blob.py black\|white [--roi ...] [--render DIR] t1 t2 ...` | Measure the ink blob: centroid, box, area, principal axis |
-| `node tools/probe.mjs --times 3,3.1 --expr "f.camera.position.toArray()"` | Evaluate an expression on the posed world |
-| `node tools/tune.mjs --times 3,3.5 --look [--space NAME] --search "x=..,y=..,z=..,tx=..,ty=..,tz=.."` | Solve a camera key against the original (coordinate descent) |
-| `node tools/tune.mjs --times ... --grid "dx=-0.1,0,0.1" --tweak "(f, t, p, T) => ..."` | Grid search over any tweak |
-| `.venv/bin/python tools/py/camkey.py T '{"x":..}'` | A solved camera as a key line (target moved to 1 m) |
-| `tools/pairsheet.sh RENDER.mp4 T0 START DUR FPS OUT.png` | Full-rate motion sheet, original next to ours |
-| `.venv/bin/python tools/py/tip.py RENDER.mp4 T0 START END` | Track a limb's extreme point, original vs ours |
-| `node tools/motion.mjs --char NAME --joints a,b --from A --to B` | Joint speed and acceleration peaks (`--char camera` for the camera) |
-| `.venv/bin/python tools/py/seg.py A B R1.mp4 T01 [R2.mp4 T02]` | A/B agreement per 0.1 s of partial renders |
-| `.venv/bin/python tools/py/pops.py ORIG.mp4 RENDER.mp4 DUR` | Frame-to-frame jumps the original doesn't have |
-| `.venv/bin/python tools/py/score.py bad_apple_original.mp4 F.mp4 DUR [OUT.csv]` | Per-frame agreement, per-second bars |
-| `./make_video.sh [--to SECONDS] "TITLE"` | **The deliverable:** both passes, score, compose into `deliverable/bad_apple_3d.mp4` |
-
-The second argument of `pairsheet.sh`, `tip.py` and `seg.py` is the film time of the render's first frame: 0 for a
-full render, or the `--from` of a partial one.
-
-**Reading a disagreement map:** gray = dark in both, red = dark only in the original, blue = dark only in ours.
-In white-on-black passages "dark" is the background, so the colors swap meaning. A red band on one side and a blue
-band on the other is a framing offset: fix the camera before the model.
-
-## The score
-
-`score.py` decodes both videos at 160×120 grayscale and counts the pixels on the same side of mid-gray, per
-frame. It is a good guide to framing and timing, and blind to small details (a face, fingers, a bite mark), to
-whether a shape is the right *thing*, and to how motion feels. Treat it as one signal among the strips, the
-turntables and the full-rate sheets.
+See [WORKFLOW.md](WORKFLOW.md) for production passes and [TOOLS.md](TOOLS.md) for commands.
