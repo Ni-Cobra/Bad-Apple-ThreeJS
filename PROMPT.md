@@ -2,6 +2,11 @@
 
 **TARGET: the entire supplied `bad_apple_original.mp4`, from 0:00 through its final frame.**
 
+**One-shot production.** Make the best film you can in this run. Work autonomously through the entire
+target in chronological order. Spend the time needed on interpretation, performance and retakes.
+Finishing the timeline or exporting a playable MP4 is a milestone. Keep working while significant
+visual or motion defects can be resolved.
+
 ---
 
 You are recreating the *Bad Apple!!* shadow-art music video in **true 3D** with Three.js, in this repository, for
@@ -42,13 +47,32 @@ any other angle too.
   original shows, how you stage it in 3D.
 - `docs/STATUS.md`: the latest full-pass score (mean, median, the weakest seconds), known issues, and the
   experiments you rejected and why.
+- [docs/sequences.json](docs/sequences.json) with a contiguous frame plan, interpretation, dependencies,
+  measurements, review findings, remaining issues and the accepted version of every sequence.
 
 ## Production and acceptance
 
-Follow [the production workflow](docs/WORKFLOW.md). Review the reference with sound, plan the film, then
-block complete sequences before detailing their models and motion. Temporary articulated 3D stand-ins
-are allowed during blocking. Replace all of them before accepting a sequence.
+Follow [the workflow](docs/WORKFLOW.md) and [agent guide](AGENTS.md). Survey the whole source with
+sound and plan one world. Then finish **one continuous sequence at a time**, usually 3–8 seconds,
+with about a second of context on both sides. Choose natural handoffs. Study, measure, block, model,
+animate, compare, refine and accept that sequence before building the next. Use temporary articulated
+stand-ins only during blocking. Revisit earlier sequences affected by shared changes.
 
-Finish when the target is fully staged, every character passes turntable inspection, contacts and transitions
-are verified, continuous motion has been reviewed against the original and the delivery build covers the
-target through its last frame. Document the review method, remaining limitations and full score in STATUS.
+Read the source independently before posing it. Check the overview at 2–4 fps, each performance
+at 10–15 fps and contacts, transformations, whips and ambiguous action at all 30 fps. Use continuous
+normal-speed comparisons with audio for timing. Test plausible alternatives in 3D when depth,
+facing or camera motion is ambiguous.
+
+Aim for **at least 0.90 mean and 0.90 median agreement** over the film. Revisit every sequence below
+0.85 mean and investigate every half-second below 0.80. Check foreground overlap, edges, motion,
+small features and visual identity even at high agreement. Document perceptual tradeoffs with evidence.
+An incorrect action, character, cut or camera move still requires a fix regardless of score.
+
+You are the sole director and implementer. After your own refinement, use **one fresh independent
+reviewer** per sequence as specified in [AGENTS.md](AGENTS.md). Resolve significant findings, retest,
+then record acceptance. Limit the team to one active reviewer. Retain responsibility for the result.
+
+Before sign-off, verify the entire plan, the modeled cast from all sides, contacts, transitions, shared
+asset regressions and continuous motion. Build and review the complete comparison with sound through
+the last frame. Run the final checks in the workflow. Record actual review coverage, limitations,
+full scores and rejected experiments in STATUS. Keep iterating on known fixable problems.

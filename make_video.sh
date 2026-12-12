@@ -3,9 +3,10 @@
 # The original and the Three.js recreation side by side, the behind-the-scenes view and the running score below.
 #
 #   ./make_video.sh "Your title"             render both passes, score them and compose the video
-#   ./make_video.sh "Your title" --reuse     keep the passes already rendered in tmp_out/ (just re-compose)
+#   ./make_video.sh "Your title" --reuse     reuse verified assembled passes when current
 #   ./make_video.sh --to 30 "Your title"     the first 30 seconds (default is the whole source video)
 #
+#   ./make_video.sh --fresh "Your title"    regenerate both passes, ignoring cached ranges
 # The title goes under "recreated in 3D with Three.js" (for example the credits); it may be left out.
 # Renders take several minutes: both passes run at the same time on the CPU. Intermediate files go in tmp_out/.
 set -euo pipefail
@@ -13,10 +14,10 @@ cd "$(dirname "$0")"
 
 TO=""
 TITLE=""
-REUSE=0
+BUILD=()
 while [ $# -gt 0 ]; do
   case "$1" in
-    --reuse) REUSE=1 ;;
+    --reuse|--fresh) BUILD+=("$1") ;;
     --to) TO=$2; shift ;;
     --title) TITLE=$2; shift ;;
     -h|--help) sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
@@ -49,35 +50,15 @@ fi
 TO=$(node tools/span.mjs ${TO:+"$TO"})
 mkdir -p tmp_out deliverable
 
-# ---- the two passes: the film, and behind the scenes ----
-render_passes() {
-  local pids=() v
-  for v in final bts; do
-    rm -f "tmp_out/$v.part.mp4"
-    node tools/render.mjs video --from 0 --to "$TO" --view "$v" --out "tmp_out/$v.part.mp4" >/dev/null 2>"tmp_out/render_$v.log" &
-    pids+=($!)
-  done
-  local start=$SECONDS
-  progress() { grep -ao "$1 frame [0-9]*/[0-9]*" "tmp_out/render_$1.log" 2>/dev/null | tail -1 | sed "s/$1 frame //" || true; }
-  while kill -0 "${pids[@]}" 2>/dev/null; do
-    printf '\r  final %-11s behind the scenes %-11s %ds ' "$(progress final)" "$(progress bts)" $((SECONDS - start))
-    sleep 5
-  done
-  echo
-  for i in 0 1; do wait "${pids[$i]}" || die "The render failed; see tmp_out/render_$([ $i = 0 ] && echo final || echo bts).log"; done
-  mv tmp_out/final.part.mp4 tmp_out/final.mp4
-  mv tmp_out/bts.part.mp4 tmp_out/bts.mp4
-}
+# ---- build and verify both passes before replacing the previous delivery ----
+node tools/build.mjs --to "$TO" "${BUILD[@]}"
 
-if [ $REUSE = 1 ] && [ -f tmp_out/final.mp4 ] && [ -f tmp_out/bts.mp4 ]; then
-  node tools/span.mjs "$TO" tmp_out/final.mp4 tmp_out/bts.mp4 >/dev/null
-  say "Reusing tmp_out/final.mp4 and tmp_out/bts.mp4"
-else
-  say "Rendering 0 - ${TO} s, the film and behind the scenes (several minutes)..."
-  render_passes
-fi
-
-# ---- compose (scores the film against the original on the way) ----
 say "Composing the video${TITLE:+ with the title \"$TITLE\"}..."
-tools/compose.sh tmp_out/final.mp4 tmp_out/bts.mp4 "$TO" deliverable "$TITLE"
+OUT=$(mktemp -d tmp_out/compose.XXXXXXXX)
+trap 'rm -rf "$OUT"' EXIT
+tools/compose.sh tmp_out/final.mp4 tmp_out/bts.mp4 "$TO" "$OUT" "$TITLE"
+node tools/build.mjs --to "$TO" --output "$OUT"
+mv "$OUT/bad_apple_3d.mp4" deliverable/
+mv "$OUT/score.csv" deliverable/
+mv "$OUT/delivery.json" tmp_out/
 say "Done: deliverable/bad_apple_3d.mp4"

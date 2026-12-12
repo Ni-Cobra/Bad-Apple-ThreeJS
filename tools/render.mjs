@@ -71,11 +71,15 @@ if (mode === 'stills') {
   const out = opt('out', `tmp_out/${view}.mp4`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   const p = ffmpeg(['-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(fps), '-i', '-',
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', out]);
+    // Independent chunks need the same decoding delay, even for a one-frame tail.
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p',
+    ...(argv.includes('--chunk') ? ['-bf', '0'] : []), out]);
   const n = Math.round((to - from) * fps);
+  const start = from * fps;
+  const first = Math.abs(start - Math.round(start)) < 1e-8 ? Math.round(start) : start;
   const t0 = Date.now();
   for (let i = 0; i < n; i++) {
-    const t = from + i / fps;
+    const t = (first + i) / fps;
     const buf = await grab(t);
     if (!p.stdin.write(buf)) await new Promise((r) => p.stdin.once('drain', r));
     if (i % 30 === 0) process.stderr.write(`\r${view} frame ${i}/${n}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);

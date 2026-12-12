@@ -11,12 +11,19 @@ RADIUS = 4
 CAP = 12
 
 
-def decode(path, start, count):
+def grayscale(path, start, count):
     raw = subprocess.check_output([
         'ffmpeg', '-v', 'error', '-ss', str(start / FPS), '-i', path,
-        '-frames:v', str(count), '-vf', 'scale=160:120', '-pix_fmt', 'gray', '-f', 'rawvideo', '-'
+        '-frames:v', str(count), '-vf', 'scale=160:120', '-fps_mode', 'passthrough',
+        '-pix_fmt', 'gray', '-f', 'rawvideo', '-'
     ])
-    return np.frombuffer(raw, np.uint8).reshape(count, 120, 160) < 128
+    if len(raw) != count * 120 * 160:
+        raise ValueError(f'Incomplete decode of {path} at frame {start} for {count} frames')
+    return np.frombuffer(raw, np.uint8).reshape(count, 120, 160)
+
+
+def decode(path, start, count):
+    return grayscale(path, start, count) < 128
 
 
 def edges(mask):
@@ -59,11 +66,11 @@ def lag(original, render, start, end):
     return shift
 
 
-def rows(original, render, first):
+def rows(original, render, first, window=WINDOW):
     steps = original[1:] ^ original[:-1]
     ours = render[1:] ^ render[:-1]
-    for i in range(0, len(original), WINDOW):
-        j = min(i + WINDOW, len(original))
+    for i in range(0, len(original), window):
+        j = min(i + window, len(original))
         a, b = original[i:j], render[i:j]
         # Use the same inferred foreground polarity for both images.
         invert = a.mean(axis=(1, 2), keepdims=True) > 0.5

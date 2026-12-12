@@ -115,4 +115,5 @@ its line of sight. This view is how anyone checks that the film is real 3D: char
 shaded look. Add one for every character and major prop: it is where proportions and the model's other sides get
 checked.
 
-See [WORKFLOW.md](WORKFLOW.md) for production passes and [TOOLS.md](TOOLS.md) for commands.
+See [WORKFLOW.md](WORKFLOW.md) for sequence acceptance and [TOOLS.md](TOOLS.md#sequence-plan)
+for how to declare shared and local dependencies.

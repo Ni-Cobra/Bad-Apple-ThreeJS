@@ -2,7 +2,11 @@
 
 ## World layout
 
-The starting scene is empty. Record stage positions, camera routes and shared props here during direction.
+The starting scene is empty. Map all stages in the same world before starting the first sequence.
+Record positions in meters, facing, ground heights, camera routes and shared props.
+
+| Stage or actor | Position and facing | Camera path | Props and links to other stages |
+| --- | --- | --- | --- |
 
 ## Reference observations
 
@@ -16,5 +20,13 @@ These are short workflow checks. Confirm the surrounding action before assigning
 
 ## Production beats
 
-| Start and end | Source action and musical cue | 3D staging and camera | Transition and open questions |
+Use the ids and frame ranges in [sequences.json](sequences.json). Give each distinct action or
+accent a row. Separate what is visible from inferred depth, handedness and camera travel.
+
+| Sequence, frames [first, end), seconds | Observed action, facing, limb, prop and musical cue | Measurements and key frames | 3D performance and camera | Incoming and outgoing motion, palette |
+| --- | --- | --- | --- | --- |
+
+## Ambiguous action
+
+| Sequence and frames | Plausible readings | Evidence from blocked alternatives | Staging decision and reason |
 | --- | --- | --- | --- |
