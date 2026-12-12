@@ -62,6 +62,11 @@ export class Film {
     this.director.apply(t);
     const isBts = view === 'bts';
     this.bts.visible = isBts;
+    if (isBts && this.director.lab) {
+      this.scene.overrideMaterial = this.normalMat;
+      this.scene.background = this.btsBg;
+      return { scene: this.scene, camera: this.camera };
+    }
     if (isBts) {
       this.director.applyBts(t);
       this.scene.background = this.btsBg;

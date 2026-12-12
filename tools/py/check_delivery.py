@@ -23,9 +23,12 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def main(source, manifest):
+def main(source, manifest, target=None):
     original = streams(source)
     count = int(original['video']['nb_frames'])
+    if target is not None:
+        require(0 < int(target) <= count, 'Target exceeds source')
+        count = int(target)
     duration = count / FPS
     film = 'tmp_out/final.mp4'
     movie = 'deliverable/bad_apple_3d.mp4'

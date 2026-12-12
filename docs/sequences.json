@@ -10,7 +10,112 @@
         "src/shots/orbit.js",
         "src/characters/reimu.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "dfbed153593fec581e45aa0e4059767eed9505baf13255589f8d591137702d22",
+        "dir": "tmp_out/validation/0-202-full-dfbed153593f",
+        "metrics": {
+          "full": {
+            "start": 0,
+            "end": 6.733333,
+            "agreement": 0.946676,
+            "fg_iou": 0.802554,
+            "edge_px": 4.607266,
+            "ref_motion": 0.016411,
+            "our_motion": 0.014849,
+            "motion_error": 0.027331,
+            "lag_frames": 0,
+            "median": 0.939245,
+            "below80": [],
+            "windows": [
+              1,
+              1,
+              0.99525,
+              0.91706,
+              0.93935,
+              0.92135,
+              0.91356,
+              0.9213,
+              0.93897,
+              0.9344,
+              0.94717,
+              0.94114,
+              0.94227,
+              0.93592
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 0,
+        "end": 202,
+        "quality": "full",
+        "revision": "dfbed153593fec581e45aa0e4059767eed9505baf13255589f8d591137702d22",
+        "signature": "17bc7333ac788590cbac7ad38a9afd55e167a8a6b73693a506671ebe454a22c8",
+        "dir": "tmp_out/validation/0-202-full-dfbed153593f",
+        "metrics": {
+          "full": {
+            "start": 0,
+            "end": 6.733333,
+            "agreement": 0.946676,
+            "fg_iou": 0.802554,
+            "edge_px": 4.607266,
+            "ref_motion": 0.016411,
+            "our_motion": 0.014849,
+            "motion_error": 0.027331,
+            "lag_frames": 0,
+            "median": 0.939245,
+            "below80": [],
+            "windows": [
+              1,
+              1,
+              0.99525,
+              0.91706,
+              0.93935,
+              0.92135,
+              0.91356,
+              0.9213,
+              0.93897,
+              0.9344,
+              0.94717,
+              0.94114,
+              0.94227,
+              0.93592
+            ]
+          }
+        },
+        "flags": [
+          "full 1.000–1.500s low foreground overlap despite high agreement",
+          "full 1.000–1.500s check missing or extra motion",
+          "full 1.500–2.000s possible lag -1 frames",
+          "full 3.500–4.000s possible lag +1 frames",
+          "full 6.000–6.500s possible lag -1 frames",
+          "full opposite-direction on 3 frames, first at 46",
+          "full speed-mismatch on 6 frames, first at 47",
+          "full missing-motion on 2 frames, first at 131",
+          "Check frame 44 for a pop (0.0732 vs 0.0235)"
+        ],
+        "film": "tmp_out/review/cache/0-232-full-5cd61ff53eea74060a6f7cb83a662a84fef768a6e76f4b0b2543065972d0c617-final.mp4",
+        "witness": "tmp_out/review/cache/0-232-full-5cd61ff53eea74060a6f7cb83a662a84fef768a6e76f4b0b2543065972d0c617-bts.mp4",
+        "history": "tmp_out/review/0-232-full.json",
+        "padded": [
+          0,
+          232
+        ],
+        "review": {
+          "revision": "dfbed153593fec581e45aa0e4059767eed9505baf13255589f8d591137702d22",
+          "sourceAndStaging": "43–201, backlit locks part at lens, pull back then ease forward. Two lobes rule against a full orbit.",
+          "modelsAndTurntables": "Four shaded Reimu views, jointed IK body with two-layer skirt, collar and tapered sleeves.",
+          "motionAndAudio": "Sampled 1x with audio and 0.25x, 0–7.73. Walk cycle 52 frames matches four kicks.",
+          "contacts": "Left sole stable at z −.673 and right at −.361 through planted intervals. See STATUS.",
+          "joinsAndWitness": "Witness and difference samples through 231. First light on right. Push resumes at 198, profile in next core.",
+          "independentReview": "e015828f9e3f reviewer revised full turn to alternating obliques. Stiff cuffs, missing flank opening at 2.7–6.73 and low shoulder at 2.25–2.8.",
+          "resolution": "Retake changes arms, collar, hair and bow. Alternating openings visible in new frame pairs at 112, 140 and 168.",
+          "directorDecision": "accept",
+          "investigation": "First white spreads faster at 44 and thin slivers merge around 47–50. The 1 frame lag estimates reverse sign on swings. Chose stronger movement over .004 mean loss, retained close-up edge differences."
+        }
+      }
     },
     {
       "id": "offering",

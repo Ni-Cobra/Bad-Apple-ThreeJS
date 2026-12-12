@@ -30,3 +30,8 @@
 | petal | 1915–2130 | 63.83–71.00 | Yuyuko turns her head. A folding fan opens. Petals blow through, push past the face and follow one isolated falling petal. |
 
 ## Shot notes
+
+### Orbit
+At 44 the first slit opens on the right, closes to a wedge at 48, and clears both sides by 68. Track the apparent head centre from x130 through x300 at 76, back to 205 at 103. Repeated lateral extremes at 129, 155 and 181 give a 52 frame cycle. The paired bow lobes stay broad while gaps open first beside one sleeve then the other. Stage the back toward us with walking counterrotation and a small changing camera azimuth. Test a wider orbit against bow width. At 160 the bow spans about 125 px, its top 19 px from the edge. Approach from 198.
+
+The figure advances along +Z from −2.424 m. Each foot stays down for 26 frames. The camera oscillates around 180° while the shoulders counterturn. A full orbit made the bow disappear behind the head twice per four kicks. The reference retains both lobes, even at the long-lock extremes of 114 and 140.

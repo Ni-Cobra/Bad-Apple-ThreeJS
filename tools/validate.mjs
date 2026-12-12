@@ -122,10 +122,13 @@ async function main() {
   if (opt.help) {
     console.log(`node tools/validate.mjs --from A --to B [--pad 1] [--reference | --draft] [--region name=x0,y0,x1,y1]
 node tools/validate.mjs --sequence ID [--reference | --draft | --accept]
-node tools/validate.mjs --status | --check | --delivery`);
+node tools/validate.mjs --status | --check | --delivery  [--to SECONDS]`);
     return;
   }
-  const project = production(await frameCount(source));
+  // An explicit commission can end before the source. Never infer that
+  // endpoint from an unfinished plan or from an existing preview.
+  const scoped = (opt.status || opt.check || opt.delivery) && opt.to !== undefined;
+  const project = production(scoped ? (await span(0, opt.to))[1] : await frameCount(source));
   const { plan, covered, total } = project;
   if ([opt.status, opt.check, opt.delivery, opt.reference, opt.draft, opt.accept].filter(Boolean).length > 1) {
     throw new Error('Choose a single mode. See --help.');
@@ -141,7 +144,7 @@ node tools/validate.mjs --status | --check | --delivery`);
     requirePredecessors(project);
     if (opt.delivery) {
       verifyDelivery(project);
-      await run('.venv/bin/python', ['tools/py/check_delivery.py', source, manifest]);
+      await run('.venv/bin/python', ['tools/py/check_delivery.py', source, manifest, total]);
     }
     return;
   }

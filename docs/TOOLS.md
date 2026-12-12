@@ -204,3 +204,11 @@ band on the other is a framing offset: fix the camera before the model.
 frame. It is a good guide to framing and timing, and blind to small details (a face, fingers, a bite mark), to
 whether a shape is the right *thing*, and to how motion feels. Treat it as one signal among the strips, the
 turntables and motion review.
+
+### Commissioned excerpt
+
+For a target shorter than the reference, state the same explicit end for the build and for validation.
+For this production use `node tools/validate.mjs --check --to 71`, `./make_video.sh --to 71 "First movement"` and
+`node tools/validate.mjs --delivery --to 71`. Omitting the end still checks against the entire reference.
+Core review chunks use the same frame clock, sample settings, revision and checksums as delivery. When adjacent
+shots change, validate the incoming join with both shots present.

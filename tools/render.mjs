@@ -26,41 +26,20 @@ page.on('pageerror', (e) => console.error('[pageerror]', e.message));
 await page.goto(`http://127.0.0.1:${port}/index.html?w=${W}&h=${H}&${opt('query', '')}`);
 await page.waitForFunction(() => window.BA && window.BA.ready, null, { timeout: 60000 });
 
-// Keep frame transfer binary on loopback. Serializing a 720p frame as text
-// through the automation protocol costs more than drawing it.
-let pixels;
-const serve = server.listeners('request')[0];
-server.removeListener('request', serve);
-server.on('request', (req, res) => {
-  if (req.method !== 'POST' || req.url !== '/frame') return serve(req, res);
-  const chunks = [];
-  req.on('data', chunk => chunks.push(chunk));
-  req.on('end', () => {
-    pixels = Buffer.concat(chunks);
-    res.writeHead(204).end();
-  });
-});
 const tweak = opt('tweak');
 async function grab(t) {
-  await page.evaluate(async ({ t, view, samples, tweak }) => {
+  const png = await page.evaluate(async ({ t, view, samples, tweak }) => {
     if (tweak) {
       const T = await import('three');
       const fn = new Function('return (' + tweak + ')')();
       window.BA.film.director.tweak = (f, tt) => fn(f, tt, T);
     }
     window.BA.renderFrame(t, { view, samples });
-    const gl = document.querySelector('canvas').getContext('webgl2');
-    const body = new Uint8Array(gl.drawingBufferWidth * gl.drawingBufferHeight * 4);
-    gl.readPixels(0, 0, gl.drawingBufferWidth, gl.drawingBufferHeight, gl.RGBA, gl.UNSIGNED_BYTE, body);
-    await fetch('/frame', { method: 'POST', body });
+    // The browser's lossless PNG encoder is particularly effective on the
+    // two-tone frames. Keep row order and stream directly to the decoder.
+    return document.querySelector('canvas').toDataURL().split(',')[1];
   }, { t, view, samples, tweak });
-  const raw = pixels;
-  if (raw?.length !== W * H * 4) throw new Error('Incomplete frame');
-  // flip rows (GL is bottom-up)
-  const out = Buffer.alloc(raw.length);
-  const row = W * 4;
-  for (let y = 0; y < H; y++) raw.copy(out, (H - 1 - y) * row, y * row, (y + 1) * row);
-  return out;
+  return Buffer.from(png, 'base64');
 }
 
 function ffmpeg(args) {
@@ -76,11 +55,7 @@ if (mode === 'stills') {
   for (const t of times) {
     const buf = await grab(t);
     const file = path.join(outDir, `${view}_${t.toFixed(2)}.png`);
-    await new Promise((res) => {
-      const p = ffmpeg(['-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-i', '-', '-frames:v', '1', file]);
-      p.on('close', res);
-      p.stdin.end(buf);
-    });
+    fs.writeFileSync(file, buf);
     console.log(file);
   }
 } else if (mode === 'video') {
@@ -88,7 +63,7 @@ if (mode === 'stills') {
   const from = Number(opt('from', 0)), to = Number(opt('to') ?? await frameCount(source) / 30);
   const out = opt('out', `tmp_out/${view}.mp4`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  const p = ffmpeg(['-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(fps), '-i', '-',
+  const p = ffmpeg(['-f', 'image2pipe', '-c:v', 'png', '-r', String(fps), '-i', '-',
     // Independent chunks need the same decoding delay, even for a one-frame tail.
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p',
     ...(argv.includes('--chunk') ? ['-bf', '0'] : []), out]);
