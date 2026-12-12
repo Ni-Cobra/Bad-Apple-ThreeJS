@@ -1,32 +1,32 @@
-# Storyboard
+# Bad Apple!! · First movement
 
-## World layout
+30 fps. Intervals use absolute source frames with an exclusive upper bound. The commission ends at 71 seconds. Coordinates are metres, Y up. Cast look along local +Z before turning. Screen directions below describe the source. Depth is inferred.
 
-The starting scene is empty. Map all stages in the same world before starting the first sequence.
-Record positions in meters, facing, ground heights, camera routes and shared props.
+## Stages
 
-| Stage or actor | Position and facing | Camera path | Props and links to other stages |
-| --- | --- | --- | --- |
+| Stage | Centre and orientation | Camera and links |
+|---|---|---|
+| Shrine | (0,0,0), feet at ground | Start inside hair. Orbit, then settle on left profile and track fruit upward. |
+| Sky | (10,5,0), travel toward −X | Match fruit to hand. Withdraw past broom and stars, follow turn toward distant house. |
+| Hall | (20,0,0), floating above ground | Follow the discard into the robed figure and through her raised hand. |
+| Tea | (30,0,0), frontal to left | Expand from wing tips to profile and descend after cup. |
+| Clock | (40,0,0), pivot toward left | Roll with watch then withdraw. Follow throw into next wing. |
+| Crystals | (50,0,0), rotating | Circle girl, approach hands. Wipe across span before slash. |
+| Garden | (60,0,0), ground at zero | Track edge to swordswoman then move through blossom toward fan dancer. |
 
-## Reference observations
+## Beats
 
-These are short workflow checks. Confirm the surrounding action before assigning shot boundaries or depth.
+| Sequence | Frames | Seconds | Observations and intended staging |
+|---|---|---|---|
+| orbit | 0–202 | 0.00–6.73 | Black fills the frame through 42. A close shoulder and hair clear the lens, rapid alternating side and full views in a pullback. Bow clears top at 116, smallest near 161. Reverse the dolly as the first arm rises. |
+| offering | 202–441 | 6.73–14.70 | Reimu reaches left, lifts the apple toward her mouth, dips, then throws it up. Whip into the spinning fruit. Black on white. |
+| flight | 441–644 | 14.70–21.47 | Inversion into a descending hand, bite and turn to reveal Marisa on a broom. Pull back very quickly to the star field, then a smaller rocking motion. |
+| tower | 644–841 | 21.47–28.03 | Star trails whip past a distant mansion. Rider banks away and fills the view. Hand opens and the core tumbles away to another inversion. |
+| gesture | 841–1098 | 28.03–36.60 | Spinning core becomes a hovering figure in long robes. A sweep, full turn and raised index. Travel into the hand as the other fingers close. |
+| tea | 1098–1274 | 36.60–42.47 | The fingers resolve into Remilia with bat wings. She turns to profile, extends a teacup and lets it drop. The cup turns toward us. |
+| clock | 1274–1503 | 42.47–50.10 | Cup turns into the edge of a skirt in negative. Round watch and chain twist to reveal Sakuya. Arm flourish, raised knife and throw to left. |
+| crystal | 1503–1739 | 50.10–57.97 | Blade lengthens into a crystal wing. Flandre turns through profile, opens both wings and hands. Diagonal wipe and horizontal slash. |
+| garden | 1739–1915 | 57.97–63.83 | The bright edge pulls back into Youmu and her trailing spirit. Sword arc and scatter, pass the tree in blossom toward the second figure. |
+| petal | 1915–2130 | 63.83–71.00 | Yuyuko turns her head. A folding fan opens. Petals blow through, push past the face and follow one isolated falling petal. |
 
-| Film time (s) | Observed action | Staging question |
-| --- | --- | --- |
-| 5.0–6.4 | The bow shifts across the frame as the sleeves separate and overlap. | How much of the apparent turn comes from the camera? |
-| 10.0–11.4 | The apple descends away from the face and leaves the lower edge as the head dips. | Track wrist, apple and head together through the exit. |
-| 20.0–21.4 | A light rider and broom bob against dark sky. Star streaks lengthen near the end. | Compare background travel with the rider's screen position. |
-
-## Production beats
-
-Use the ids and frame ranges in [sequences.json](sequences.json). Give each distinct action or
-accent a row. Separate what is visible from inferred depth, handedness and camera travel.
-
-| Sequence, frames [first, end), seconds | Observed action, facing, limb, prop and musical cue | Measurements and key frames | 3D performance and camera | Incoming and outgoing motion, palette |
-| --- | --- | --- | --- | --- |
-
-## Ambiguous action
-
-| Sequence and frames | Plausible readings | Evidence from blocked alternatives | Staging decision and reason |
-| --- | --- | --- | --- |
+## Shot notes

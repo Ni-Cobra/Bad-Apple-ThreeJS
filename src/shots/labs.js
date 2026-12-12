@@ -1,3 +1,4 @@
+import { stages } from './stages.js';
 /*
  * Turntables: one model alone at the origin, the camera circling it. Open http://127.0.0.1:8080/?lab=NAME&t=0.8
  * (add &view=bts for the shaded behind-the-scenes look), or render them:
@@ -6,7 +7,7 @@
  *   hero: (f, t) => { f.hero.root.visible = true; f.hero.pose({ ... }); turntable(f.camera, t); },
  */
 export const LABS = {
-  empty: (f, t) => turntable(f.camera, t),
+  ...Object.assign({}, ...stages.map(stage => stage.labs)),
 };
 
 // circle the origin at `dist`, `y` high, looking at height `lookY`; `speed` radians per second

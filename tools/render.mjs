@@ -26,18 +26,36 @@ page.on('pageerror', (e) => console.error('[pageerror]', e.message));
 await page.goto(`http://127.0.0.1:${port}/index.html?w=${W}&h=${H}&${opt('query', '')}`);
 await page.waitForFunction(() => window.BA && window.BA.ready, null, { timeout: 60000 });
 
+// Keep frame transfer binary on loopback. Serializing a 720p frame as text
+// through the automation protocol costs more than drawing it.
+let pixels;
+const serve = server.listeners('request')[0];
+server.removeListener('request', serve);
+server.on('request', (req, res) => {
+  if (req.method !== 'POST' || req.url !== '/frame') return serve(req, res);
+  const chunks = [];
+  req.on('data', chunk => chunks.push(chunk));
+  req.on('end', () => {
+    pixels = Buffer.concat(chunks);
+    res.writeHead(204).end();
+  });
+});
 const tweak = opt('tweak');
 async function grab(t) {
-  const b64 = await page.evaluate(async ({ t, view, samples, tweak }) => {
+  await page.evaluate(async ({ t, view, samples, tweak }) => {
     if (tweak) {
       const T = await import('three');
       const fn = new Function('return (' + tweak + ')')();
       window.BA.film.director.tweak = (f, tt) => fn(f, tt, T);
     }
     window.BA.renderFrame(t, { view, samples });
-    return window.BA.readPixels();
+    const gl = document.querySelector('canvas').getContext('webgl2');
+    const body = new Uint8Array(gl.drawingBufferWidth * gl.drawingBufferHeight * 4);
+    gl.readPixels(0, 0, gl.drawingBufferWidth, gl.drawingBufferHeight, gl.RGBA, gl.UNSIGNED_BYTE, body);
+    await fetch('/frame', { method: 'POST', body });
   }, { t, view, samples, tweak });
-  const raw = Buffer.from(b64, 'base64');
+  const raw = pixels;
+  if (raw?.length !== W * H * 4) throw new Error('Incomplete frame');
   // flip rows (GL is bottom-up)
   const out = Buffer.alloc(raw.length);
   const row = W * 4;

@@ -15,8 +15,10 @@ export async function prepare(project, a, b, opt) {
   const history = historyFor(key);
   const saved = fs.existsSync(history) ? read(history) : {};
   const prior = saved.reference === project.reference ? saved : {};
-  const current = await renderRange(project, a, b, 'final', opt.draft);
-  const bts = opt.bts ? await renderRange(project, a, b, 'bts', opt.draft) : null;
+  const [current, bts] = await Promise.all([
+    renderRange(project, a, b, 'final', opt.draft),
+    opt.bts ? renderRange(project, a, b, 'bts', opt.draft) : null,
+  ]);
   const previous = prior.current === current ? prior.previous : prior.current;
   const best = prior.best;
   write(history, { current, previous, best, reference: project.reference });

@@ -1,4 +1,111 @@
 {
   "fps": 30,
-  "sequences": []
+  "sequences": [
+    {
+      "id": "orbit",
+      "first": 0,
+      "end": 202,
+      "interpretation": "Black fills the frame through 42. A close shoulder and hair clear the lens, rapid alternating side and full views in a pullback. Bow clears top at 116, smallest near 161. Reverse the dolly as the first arm rises.",
+      "dependencies": [
+        "src/shots/orbit.js",
+        "src/characters/reimu.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "offering",
+      "first": 202,
+      "end": 441,
+      "interpretation": "Reimu reaches left, lifts the apple toward her mouth, dips, then throws it up. Whip into the spinning fruit. Black on white.",
+      "dependencies": [
+        "src/shots/offering.js",
+        "src/characters/reimu.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "flight",
+      "first": 441,
+      "end": 644,
+      "interpretation": "Inversion into a descending hand, bite and turn to reveal Marisa on a broom. Pull back very quickly to the star field, then a smaller rocking motion.",
+      "dependencies": [
+        "src/shots/flight.js",
+        "src/characters/marisa.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "tower",
+      "first": 644,
+      "end": 841,
+      "interpretation": "Star trails whip past a distant mansion. Rider banks away and fills the view. Hand opens and the core tumbles away to another inversion.",
+      "dependencies": [
+        "src/shots/tower.js",
+        "src/characters/marisa.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "gesture",
+      "first": 841,
+      "end": 1098,
+      "interpretation": "Spinning core becomes a hovering figure in long robes. A sweep, full turn and raised index. Travel into the hand as the other fingers close.",
+      "dependencies": [
+        "src/shots/gesture.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "tea",
+      "first": 1098,
+      "end": 1274,
+      "interpretation": "The fingers resolve into Remilia with bat wings. She turns to profile, extends a teacup and lets it drop. The cup turns toward us.",
+      "dependencies": [
+        "src/shots/tea.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "clock",
+      "first": 1274,
+      "end": 1503,
+      "interpretation": "Cup turns into the edge of a skirt in negative. Round watch and chain twist to reveal Sakuya. Arm flourish, raised knife and throw to left.",
+      "dependencies": [
+        "src/shots/clock.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "crystal",
+      "first": 1503,
+      "end": 1739,
+      "interpretation": "Blade lengthens into a crystal wing. Flandre turns through profile, opens both wings and hands. Diagonal wipe and horizontal slash.",
+      "dependencies": [
+        "src/shots/crystal.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "garden",
+      "first": 1739,
+      "end": 1915,
+      "interpretation": "The bright edge pulls back into Youmu and her trailing spirit. Sword arc and scatter, pass the tree in blossom toward the second figure.",
+      "dependencies": [
+        "src/shots/garden.js",
+        "src/characters/yuyuko.js"
+      ],
+      "issues": []
+    },
+    {
+      "id": "petal",
+      "first": 1915,
+      "end": 2130,
+      "interpretation": "Yuyuko turns her head. A folding fan opens. Petals blow through, push past the face and follow one isolated falling petal.",
+      "dependencies": [
+        "src/shots/petal.js",
+        "src/characters/yuyuko.js"
+      ],
+      "issues": []
+    }
+  ]
 }

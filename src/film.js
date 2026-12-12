@@ -1,3 +1,4 @@
+import { stages } from './shots/stages.js';
 import * as THREE from 'three';
 import { palette, wipeMat } from './core/materials.js';
 import { Director } from './shots/director.js';
@@ -20,7 +21,7 @@ export class Film {
     this.cast = [];                  // top-level objects, hidden before each frame (Director.resetVisibility)
     this.btsHide = [];               // registered objects the behind-the-scenes view leaves out (point sprites)
 
-    // ---- actors and props go here ----
+    for (const stage of stages) stage.setup?.(this);
 
     // ---- behind-the-scenes helpers (hidden in the final view) ----
     this.bts = new THREE.Group();
