@@ -1,18 +1,18 @@
 # Bad Apple!! · First movement
 
-30 fps. Intervals use absolute source frames with an exclusive upper bound. The commission ends at 71 seconds. Coordinates are metres, Y up. Cast look along local +Z before turning. Screen directions below describe the source. Depth is inferred.
+30 fps. Intervals use absolute source frames with an exclusive upper bound. The commission ends at 71 seconds. World coordinates are metres, Y up. Cast look along local +Z before turning. Screen measurements use the source's 480 × 360 pixels with the origin at top left. Depth, concealed hands and the camera path are inferred.
 
 ## Stages
 
 | Stage | Centre and orientation | Camera and links |
 |---|---|---|
-| Shrine | (0,0,0), feet at ground | Start inside hair. Orbit, then settle on left profile and track fruit upward. |
+| Shrine | (0,0,−2.424) to (0,0,0), feet at ground | Start tight behind Reimu. Swing across her back, settle on left profile and track fruit upward. |
 | Sky | Catch near (.13,1.37,1.64), fly toward a house at (−6.3,−8.42,80) | Match fruit to hand. Withdraw past broom and stars, follow turn toward distant house. |
 | Hall | Patchouli at (20,1.3,0), floating above ground | Follow the discard into the robed figure and through her raised hand. |
 | Tea | Remilia at (18.584,1.35,.013), yaw −81°, seen from behind | Expand from wing tips to profile and descend after cup. |
-| Clock | (40,0,0), pivot toward left | Track the last moving piece of rim. Match to an overhead view and orbit with her arms outstretched. Follow the throw into the next wing. |
-| Crystals | (50,0,0), rotating | Circle girl, approach hands. Wipe across span before slash. |
-| Garden | (60,0,0), ground at zero | Track edge to swordswoman then move through blossom toward fan dancer. |
+| Clock | Sakuya at (40,0,0), pivot toward left | Track the last moving piece of rim. Match to an overhead view and orbit with her arms outstretched. Follow the throw into the next wing. |
+| Crystals | Flandre at (50,0,0) | Circle her and approach the open hands. Follow a bright edge across the frame. |
+| Garden | Youmu at (60,0,0), cherry at (57.28,0,1.5), Yuyuko at (55.84,0,−4.1) | Pull back, then cross behind the branches toward Yuyuko. Follow one petal down past her fan. |
 
 ## Beats
 
@@ -72,7 +72,7 @@ Match cut to the distal tip at 1502.5. Flandre stands at (50,0,0). Camera passes
 ### Garden
 1739–1755 follow white curved edge to the right, hand at 1747. Youmu in left profile with bob and bow. Pull back to show two crossed scabbards, far Yuyuko at x70, wisp overhead. At 1794 lift and turn through rear, legs apart and hem rippling. Diagonal sweeps down to right at 1819, hold to 1830. Turn the prop clockwise through a full circle over 1831–1841 with a fading arc, bring it into line with the scabbard, draw the hand down until 1878. The crown of a tree streaks in from right 1880–1886, half in bloom and half bare. Push past it left into Yuyuko’s profile and loose petals by 1914.
 
-Youmu stands at (60,0,0). Her right hand leads from the high horizontal line. Turn toward the back and let the left hand open, then bring it back to the hip before the clockwise circle. Pass a near bough at (60.854,1.378,.958) at 1880–81 and cut to a wide arc at 1882. Cherry at (57.28,0,1.5). Yuyuko stands at (55.84,0,−4.1) behind it. The camera cuts at 1910.5 to see a second tree behind the incoming right profile. This is the same figure seen at a distance during the turn.
+Youmu stands at (60,0,0). Her right hand leads from the high horizontal line. Match the outgoing line near y200 by placing the camera at (59.223,1.512,.406) on 1739. Turn toward the back and let the left hand open, then bring it back to the hip before the clockwise circle. Pass a near bough at (60.854,1.378,.958) at 1880–81 and cut to a wide arc at 1882. Cherry at (57.28,0,1.5). Yuyuko stands at (55.84,0,−4.1) behind it. The camera cuts at 1910.5 to see a second tree behind the incoming right profile. This is the same figure seen at a distance during the turn.
 
 ### Petal
 1915–18 the profile moves in to x134. Cap crosses left to x94 at 1930 and right to x177 at 1954. The repeating 52-frame sway suggests steps. Triangular ornament comes up at 1922. A closed fan enters at x235 from the lower edge at 1964. Left wrist inferred behind it. Open from 1970 through 1983 until the crown reaches y232. Tip it back and forth every 12–13 frames, low at 1991, 2005, 2018, 2031, 2044, 2057, 2070, 2083. Turn from near frontal to bowed right profile around 2013–24. Camera advances from 2078. Fan drops out at 2094 and face exits left at 2115. One petal rolls edge-on, then opens to a two-lobed white shape centred at (234,186), pointing up-right at 2129.
