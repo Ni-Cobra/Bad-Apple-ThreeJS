@@ -7,10 +7,10 @@
 | Stage | Centre and orientation | Camera and links |
 |---|---|---|
 | Shrine | (0,0,0), feet at ground | Start inside hair. Orbit, then settle on left profile and track fruit upward. |
-| Sky | (0,1.4,1.6), travel toward +Z | Match fruit to hand. Withdraw past broom and stars, follow turn toward distant house. |
-| Hall | (20,0,0), floating above ground | Follow the discard into the robed figure and through her raised hand. |
-| Tea | (30,0,0), frontal to left | Expand from wing tips to profile and descend after cup. |
-| Clock | (40,0,0), pivot toward left | Roll with watch then withdraw. Follow throw into next wing. |
+| Sky | Catch near (.13,1.37,1.64), fly toward a house at (−6.3,−8.42,80) | Match fruit to hand. Withdraw past broom and stars, follow turn toward distant house. |
+| Hall | Patchouli at (20,1.3,0), floating above ground | Follow the discard into the robed figure and through her raised hand. |
+| Tea | Remilia at (18.584,1.35,.013), yaw −81°, seen from behind | Expand from wing tips to profile and descend after cup. |
+| Clock | (40,0,0), pivot toward left | Track the last moving piece of rim. Match to an overhead view and orbit with her arms outstretched. Follow the throw into the next wing. |
 | Crystals | (50,0,0), rotating | Circle girl, approach hands. Wipe across span before slash. |
 | Garden | (60,0,0), ground at zero | Track edge to swordswoman then move through blossom toward fan dancer. |
 
@@ -22,12 +22,12 @@
 | offering | 202–441 | 6.73–14.70 | Reimu reaches left, lifts the apple toward her mouth, dips, then throws it up. Whip into the spinning fruit. Black on white. |
 | flight | 441–644 | 14.70–21.47 | Inversion into a descending hand, bite and turn to reveal Marisa on a broom. Pull back very quickly to the star field, then a smaller rocking motion. |
 | tower | 644–841 | 21.47–28.03 | Star trails whip past a distant mansion. Rider banks away and fills the view. Hand opens and the core tumbles away to another inversion. |
-| gesture | 841–1098 | 28.03–36.60 | Spinning core becomes a hovering figure in long robes. A sweep, full turn and raised index. Travel into the hand as the other fingers close. |
+| gesture | 841–1098 | 28.03–36.60 | Spinning core becomes a hovering figure in long robes. A sweep, turn to profile and raised index. Travel into the hand as the other fingers close. |
 | tea | 1098–1274 | 36.60–42.47 | The fingers resolve into Remilia with bat wings. She turns to profile, extends a teacup and lets it drop. The cup turns toward us. |
-| clock | 1274–1503 | 42.47–50.10 | Cup turns into the edge of a skirt in negative. Round watch and chain twist to reveal Sakuya. Arm flourish, raised knife and throw to left. |
+| clock | 1274–1503 | 42.47–50.10 | A piece of rim spins and grows in negative. The overhead figure looks like a clock with hands before the orbit reveals Sakuya. Arm flourish, raised knife and throw to left. |
 | crystal | 1503–1739 | 50.10–57.97 | Blade lengthens into a crystal wing. Flandre turns through profile, opens both wings and hands. Diagonal wipe and horizontal slash. |
 | garden | 1739–1915 | 57.97–63.83 | The bright edge pulls back into Youmu and her trailing spirit. Sword arc and scatter, pass the tree in blossom toward the second figure. |
-| petal | 1915–2130 | 63.83–71.00 | Yuyuko turns her head. A folding fan opens. Petals blow through, push past the face and follow one isolated falling petal. |
+| petal | 1915–2130 | 63.83–71.00 | Yuyuko turns her head. Open the fan and rock it eight times. Push past the cheek and follow a petal as it falls. |
 
 ## Shot notes
 
@@ -73,3 +73,8 @@ Match cut to the distal tip at 1502.5. Flandre stands at (50,0,0). Camera passes
 1739–1755 follow white curved edge to the right, hand at 1747. Youmu in left profile with bob and bow. Pull back to show two crossed scabbards, far Yuyuko at x70, wisp overhead. At 1794 lift and turn through rear, legs apart and hem rippling. Diagonal sweeps down to right at 1819, hold to 1830. Turn the prop clockwise through a full circle over 1831–1841 with a fading arc, bring it into line with the scabbard, draw the hand down until 1878. The crown of a tree streaks in from right 1880–1886, half in bloom and half bare. Push past it left into Yuyuko’s profile and loose petals by 1914.
 
 Youmu stands at (60,0,0). Her right hand leads from the high horizontal line. Turn toward the back and let the left hand open, then bring it back to the hip before the clockwise circle. Pass a near bough at (60.854,1.378,.958) at 1880–81 and cut to a wide arc at 1882. Cherry at (57.28,0,1.5). Yuyuko stands at (55.84,0,−4.1) behind it. The camera cuts at 1910.5 to see a second tree behind the incoming right profile. This is the same figure seen at a distance during the turn.
+
+### Petal
+1915–18 the profile moves in to x134. Cap crosses left to x94 at 1930 and right to x177 at 1954. The repeating 52-frame sway suggests steps. Triangular ornament comes up at 1922. A closed fan enters at x235 from the lower edge at 1964. Left wrist inferred behind it. Open from 1970 through 1983 until the crown reaches y232. Tip it back and forth every 12–13 frames, low at 1991, 2005, 2018, 2031, 2044, 2057, 2070, 2083. Turn from near frontal to bowed right profile around 2013–24. Camera advances from 2078. Fan drops out at 2094 and face exits left at 2115. One petal rolls edge-on, then opens to a two-lobed white shape centred at (234,186), pointing up-right at 2129.
+
+Yuyuko steps from (55.84,0,−4.1) along a 54° heading. Plant each sole for 26 frames. Carry the fan in the left hand and rotate it in depth, spreading sixteen pleats. The right arm counter-swings. Retain the oblique view of the forehead decoration for two sways, then turn the upper body and gaze toward +X as the petal rolls. Camera follows above the front of the robe, descends under the tumbling petal and leaves the other figures behind. The proposed boat in the next second is beyond this movement.
