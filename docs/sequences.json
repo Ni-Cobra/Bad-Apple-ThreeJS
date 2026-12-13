@@ -875,11 +875,118 @@
       "id": "crystal",
       "first": 1503,
       "end": 1739,
-      "interpretation": "Blade lengthens into a crystal wing. Flandre turns through profile, opens both wings and hands. Diagonal wipe and horizontal slash.",
+      "interpretation": "Match the isolated tip to a swept spar. First pendant enters at 1505. Pass the wing peak at (345,102) near 1513 and arrive on the rear figure at x322 by 1528. Seven pendants per side. Turn head 1546–1557. Orbit into profile at 1583 when wings line up in depth, come around to the front by 1594 as pendants swing out then settle. Right palm rolls open viewer left at 1599, left at 1625. Smile from 1656. Fingers curl at 1682, instant inversion 1686. Push in and tilt head into smile. Bright edge sweeps from right at 1712 and stays near y200 through the push into black.",
       "dependencies": [
         "src/shots/crystal.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "98f5b03c235efcd7081e89b9eab7c080cc8c566c266f3776ed0702b8a9e504d3",
+        "dir": "tmp_out/validation/1503-1739-full-98f5b03c235e",
+        "metrics": {
+          "full": {
+            "start": 50.1,
+            "end": 57.966667,
+            "agreement": 0.868452,
+            "fg_iou": 0.676585,
+            "edge_px": 2.484734,
+            "ref_motion": 0.051773,
+            "our_motion": 0.051163,
+            "motion_error": 0.062641,
+            "lag_frames": 0,
+            "median": 0.861146,
+            "below80": [],
+            "windows": [
+              0.89465,
+              0.84891,
+              0.86076,
+              0.82824,
+              0.84264,
+              0.88245,
+              0.90206,
+              0.89506,
+              0.88845,
+              0.91277,
+              0.89877,
+              0.8573,
+              0.84434,
+              0.8218,
+              0.83873,
+              0.88188
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 1503,
+        "end": 1739,
+        "quality": "full",
+        "revision": "98f5b03c235efcd7081e89b9eab7c080cc8c566c266f3776ed0702b8a9e504d3",
+        "signature": "da0d66aead6b2577ab76159f2be49f8b95cfe5cd6543c34457e0d59e8ab17dff",
+        "dir": "tmp_out/validation/1503-1739-full-98f5b03c235e",
+        "metrics": {
+          "full": {
+            "start": 50.1,
+            "end": 57.966667,
+            "agreement": 0.868452,
+            "fg_iou": 0.676585,
+            "edge_px": 2.484734,
+            "ref_motion": 0.051773,
+            "our_motion": 0.051163,
+            "motion_error": 0.062641,
+            "lag_frames": 0,
+            "median": 0.861146,
+            "below80": [],
+            "windows": [
+              0.89465,
+              0.84891,
+              0.86076,
+              0.82824,
+              0.84264,
+              0.88245,
+              0.90206,
+              0.89506,
+              0.88845,
+              0.91277,
+              0.89877,
+              0.8573,
+              0.84434,
+              0.8218,
+              0.83873,
+              0.88188
+            ]
+          }
+        },
+        "flags": [
+          "full 53.100–53.600s possible lag -1 frames",
+          "full 53.600–54.100s possible lag -4 frames",
+          "full 54.100–54.600s possible lag +4 frames",
+          "full 55.600–56.100s possible lag -4 frames",
+          "full speed-mismatch on 24 frames, first at 1515",
+          "full opposite-direction on 8 frames, first at 1516",
+          "Check frame 1586 for a pop (0.0966 vs 0.0687)"
+        ],
+        "film": "tmp_out/review/cache/1473-1769-full-b89ff7cc886200457709088400c890c1dcbb41a90d6909a03fa87dd9dba3ad37-final.mp4",
+        "witness": "tmp_out/review/cache/1473-1769-full-b89ff7cc886200457709088400c890c1dcbb41a90d6909a03fa87dd9dba3ad37-bts.mp4",
+        "history": "tmp_out/review/1473-1769-full.json",
+        "padded": [
+          1473,
+          1769
+        ],
+        "review": {
+          "revision": "98f5b03c235efcd7081e89b9eab7c080cc8c566c266f3776ed0702b8a9e504d3",
+          "sourceAndStaging": "1503–1738 match into rear view, head leads, high orbit at 1583 to front, open both hands singly, smile then invert 1686.",
+          "modelsAndTurntables": "Flandre four shaded views after retake, 14 faceted pendants, curved rail and separate swept volume.",
+          "motionAndAudio": "49.1–58.967 sound and sampled slow. Right then left palms on paired vocal phrases.",
+          "contacts": "Wrist heights .963 m at 1602 and 1628, .914 at 1685, both soles at ground. Sweep passes in front.",
+          "joinsAndWitness": "Checked edge and palette both sides at production quality. Camera from (50.025,1.27,2.333) to (50.03,1.27,2.324) at inversion. End full black around edge.",
+          "independentReview": "4e9f9646693e flagged first pendant, missing head lead 51.55–52.85, hand articulation 53.23–56.75 and sweep 57.1.",
+          "resolution": "Changed peak, first crystal, recoil, ponytail, shoulders and trailing hand, smile and sweep. Retake compared in STATUS.",
+          "directorDecision": "accept",
+          "investigation": "1697–1723 low window gone. 1515 onset of near wing parallax, 1586 orbit reversal into dangling hands, 1593–1638 and 1668–83 swing phase differs. Retain the distinct settling and hand curl despite lower median."
+        }
+      }
     },
     {
       "id": "garden",
