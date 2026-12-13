@@ -749,11 +749,127 @@
       "id": "clock",
       "first": 1274,
       "end": 1503,
-      "interpretation": "Cup turns into the edge of a skirt in negative. Round watch and chain twist to reveal Sakuya. Arm flourish, raised knife and throw to left.",
+      "interpretation": "1274–1290 travel with the leftmost piece of rim to (60,50). Rest falls clear by 1302. Turn every 17 frames, growing until 1322. The two apparent clock hands at 1324 become fingers, seen from above with arms spread. Rotate anticlockwise once per 20 frames. Descend from overhead at 1359, arms span 410 px at 1364. Arrive in right profile, forearms on right by 1376. Turn across the back bow, elbows close, then left profile. Raise near hand palm up from 1401 to a curled hold at (144,105) by 1423. Draw across chest at 1435 and lift upright silver prop at 1446. Tilt, whip on 1471–2 and follow it left, alone at y202 from 1480. Approach until its edge spans half the frame.",
       "dependencies": [
-        "src/shots/clock.js"
+        "src/shots/clock.js",
+        "src/shots/tea.js",
+        "src/shots/gesture.js",
+        "src/characters/remilia.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "a04328171874edbd7a3b5b78f580c61691c229770a4615bfabd9ccd3dfe4b977",
+        "dir": "tmp_out/validation/1274-1503-full-a04328171874",
+        "metrics": {
+          "full": {
+            "start": 42.466667,
+            "end": 50.1,
+            "agreement": 0.9484,
+            "fg_iou": 0.647828,
+            "edge_px": 3.765594,
+            "ref_motion": 0.026907,
+            "our_motion": 0.024566,
+            "motion_error": 0.036885,
+            "lag_frames": 0,
+            "median": 0.957708,
+            "below80": [],
+            "windows": [
+              0.85699,
+              0.92948,
+              0.98295,
+              0.9828,
+              0.97602,
+              0.96721,
+              0.93652,
+              0.94982,
+              0.96084,
+              0.95448,
+              0.95152,
+              0.92378,
+              0.90804,
+              0.94122,
+              0.99292,
+              0.99121
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 1274,
+        "end": 1503,
+        "quality": "full",
+        "revision": "a04328171874edbd7a3b5b78f580c61691c229770a4615bfabd9ccd3dfe4b977",
+        "signature": "ead53b999856b22970bf6c9e13ce9df481301fa73322b927634a13775476efdf",
+        "dir": "tmp_out/validation/1274-1503-full-a04328171874",
+        "metrics": {
+          "full": {
+            "start": 42.466667,
+            "end": 50.1,
+            "agreement": 0.9484,
+            "fg_iou": 0.647828,
+            "edge_px": 3.765594,
+            "ref_motion": 0.026907,
+            "our_motion": 0.024566,
+            "motion_error": 0.036885,
+            "lag_frames": 0,
+            "median": 0.957708,
+            "below80": [],
+            "windows": [
+              0.85699,
+              0.92948,
+              0.98295,
+              0.9828,
+              0.97602,
+              0.96721,
+              0.93652,
+              0.94982,
+              0.96084,
+              0.95448,
+              0.95152,
+              0.92378,
+              0.90804,
+              0.94122,
+              0.99292,
+              0.99121
+            ]
+          }
+        },
+        "flags": [
+          "full 42.967–43.467s low foreground overlap despite high agreement",
+          "full 42.967–43.467s possible lag -1 frames",
+          "full 43.467–43.967s low foreground overlap despite high agreement",
+          "full speed-mismatch on 24 frames, first at 1277",
+          "full opposite-direction on 14 frames, first at 1279",
+          "full extra-motion on 4 frames, first at 1396",
+          "full missing-foreground on 1 frames, first at 1479",
+          "Check frame 1472 for a pop (0.1986 vs 0.142)",
+          "Check frame 1478 for a pop (0.1373 vs 0.0865)",
+          "Check frame 1279 for a pop (0.0594 vs 0.0231)",
+          "Check frame 1278 for a pop (0.0582 vs 0.0228)",
+          "Check frame 1276 for a pop (0.0488 vs 0.0232)",
+          "Check frame 1479 for a pop (0.0706 vs 0.0464)"
+        ],
+        "film": "tmp_out/review/cache/1244-1533-full-e7968db4acd6810e645d0c2852db31b8ff4d26e90c15bf4307cd780152dd24c1-final.mp4",
+        "witness": "tmp_out/review/cache/1244-1533-full-e7968db4acd6810e645d0c2852db31b8ff4d26e90c15bf4307cd780152dd24c1-bts.mp4",
+        "history": "tmp_out/review/1244-1533-full.json",
+        "padded": [
+          1244,
+          1533
+        ],
+        "review": {
+          "revision": "a04328171874edbd7a3b5b78f580c61691c229770a4615bfabd9ccd3dfe4b977",
+          "sourceAndStaging": "1274 split ceramic, 1323 overhead outstretched figure, 1363 descent to right profile then across back, high left arm and pass in front, release at 1472.",
+          "modelsAndTurntables": "Four-sided Sakuya with cuffs, braids, raised frill, jointed digits, ties and a separate silver prop.",
+          "motionAndAudio": "41.467–51.1 soundtrack, sampled comparison and slow. The lift and curl punctuate the rising vocal then release on phrase boundary.",
+          "contacts": "Palm residual zero through 1472, .668 m at 1473. Both sole heights at ground.",
+          "joinsAndWitness": "Incoming and outgoing edge and witness checked. Camera descends then match cut 1322.5. Silver tip still alone at 1502.",
+          "independentReview": "32b90f42bb26 identified shift of elbows at 46.13–46.70, torso and ties at 47.86–48.97, overhead transition early, wrist low and early clearance.",
+          "resolution": "Retook elbows, second camera arc, sash and finger work, delayed exit, repaired deterministic foot. Direct retake pairs in STATUS.",
+          "directorDecision": "accept",
+          "investigation": "1276–1319 lower broad pieces move differently. Main sliver now narrows at 1288 and 1308. 1396 extra tie motion. 1472 fast extension and 1478 pan. One-frame early clearance at 1479, retained continuous camera travel."
+        }
+      }
     },
     {
       "id": "crystal",
