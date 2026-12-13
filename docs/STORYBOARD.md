@@ -7,7 +7,7 @@
 | Stage | Centre and orientation | Camera and links |
 |---|---|---|
 | Shrine | (0,0,0), feet at ground | Start inside hair. Orbit, then settle on left profile and track fruit upward. |
-| Sky | (10,5,0), travel toward −X | Match fruit to hand. Withdraw past broom and stars, follow turn toward distant house. |
+| Sky | (0,1.4,1.6), travel toward +Z | Match fruit to hand. Withdraw past broom and stars, follow turn toward distant house. |
 | Hall | (20,0,0), floating above ground | Follow the discard into the robed figure and through her raised hand. |
 | Tea | (30,0,0), frontal to left | Expand from wing tips to profile and descend after cup. |
 | Clock | (40,0,0), pivot toward left | Roll with watch then withdraw. Follow throw into next wing. |
@@ -40,3 +40,8 @@ The figure advances along +Z from −2.424 m. Each foot stays down for 26 frames
 202–218 continue rear dolly, arc toward +X. Fruit first peeks up at 218. Through 241 it moves from x151 y350 to x159 y252. Near forearm rises. At 285–303 apple holds just left of mouth with a small gap. Head follows the dip, apple exits down at 336. Upper body rocks right. Fast swing through 355–358, pointing at 360, cuff exits 364. Fruit comes back through top at 365, falls to (265,254) at 390, rebounds to (250,146) at 411, settles to (269,200) by 438 as the next figure enters above. Track the toss with a vertical whip then ease the camera around the spinning fruit.
 
 Choose the left hand from a +X view, so her local +Z projects left. Tilt the wrist back as the elbow folds. The throw leaves a palm-relative anchor at 357, (0.155,1.507,0.651). The camera changes tracking subject during white at 364. The flight is in slow motion. The alternating screen descent and ascent comes from the camera overtaking the apple.
+
+### Flight
+The shaft and rider cross the top. Freeze from the hard negative at 444 through 457, centre of hanging fruit about (260,200). Pan along to bristle tips (469), reverse to find the raised apple (480–488), flex elbow toward face (505–513). Hat flops backward. The camera races out until the broom spans about 230 pixels by 558, then holds a rolling profile against the stars. Sky staging follows the actual catch around (0.155,1.4,1.55), heading along +Z from the shrine. This supersedes the initial isolated sky location.
+
+The hand closes over the whole apple at (0.131,1.372,1.638). Left hand holds it while right braces at 0.335 m along the shaft. Lip contacts around 506–514, 577–584 and 641–647, with actual separation on the intervening beats. The return by 644 begins the turn. Carry the flight path toward +Z and stage the house ahead.

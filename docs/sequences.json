@@ -250,9 +250,126 @@
       "interpretation": "Inversion into a descending hand, bite and turn to reveal Marisa on a broom. Pull back very quickly to the star field, then a smaller rocking motion.",
       "dependencies": [
         "src/shots/flight.js",
-        "src/characters/marisa.js"
+        "src/characters/marisa.js",
+        "src/shots/offering.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "b9e77b304d13758be272e4d6afa6e210492bfadb096f11f1568f70a0e292363a",
+        "dir": "tmp_out/validation/441-644-full-b9e77b304d13",
+        "metrics": {
+          "full": {
+            "start": 14.7,
+            "end": 21.466667,
+            "agreement": 0.907339,
+            "fg_iou": 0.655129,
+            "edge_px": 4.166548,
+            "ref_motion": 0.03855,
+            "our_motion": 0.041856,
+            "motion_error": 0.055238,
+            "lag_frames": 0,
+            "median": 0.918594,
+            "below80": [],
+            "windows": [
+              0.89235,
+              0.80616,
+              0.82823,
+              0.88727,
+              0.88692,
+              0.80529,
+              0.88107,
+              0.9585,
+              0.97152,
+              0.97332,
+              0.95523,
+              0.96391,
+              0.95967,
+              0.95605
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 441,
+        "end": 644,
+        "quality": "full",
+        "revision": "b9e77b304d13758be272e4d6afa6e210492bfadb096f11f1568f70a0e292363a",
+        "signature": "9ca8c527159728214b07bf36149beed71de934c62c8b63656e0c17051aaca047",
+        "dir": "tmp_out/validation/441-644-full-b9e77b304d13",
+        "metrics": {
+          "full": {
+            "start": 14.7,
+            "end": 21.466667,
+            "agreement": 0.907339,
+            "fg_iou": 0.655129,
+            "edge_px": 4.166548,
+            "ref_motion": 0.03855,
+            "our_motion": 0.041856,
+            "motion_error": 0.055238,
+            "lag_frames": 0,
+            "median": 0.918594,
+            "below80": [],
+            "windows": [
+              0.89235,
+              0.80616,
+              0.82823,
+              0.88727,
+              0.88692,
+              0.80529,
+              0.88107,
+              0.9585,
+              0.97152,
+              0.97332,
+              0.95523,
+              0.96391,
+              0.95967,
+              0.95605
+            ]
+          }
+        },
+        "flags": [
+          "full 16.700–17.200s possible lag +1 frames",
+          "full 17.700–18.200s possible lag -2 frames",
+          "full 18.200–18.700s low foreground overlap despite high agreement",
+          "full 18.200–18.700s possible lag -4 frames",
+          "full 19.700–20.200s low foreground overlap despite high agreement",
+          "full 19.700–20.200s possible lag -4 frames",
+          "full 20.200–20.700s low foreground overlap despite high agreement",
+          "full 20.200–20.700s possible lag +4 frames",
+          "full 20.700–21.200s low foreground overlap despite high agreement",
+          "full 20.700–21.200s possible lag +4 frames",
+          "full 21.200–21.467s low foreground overlap despite high agreement",
+          "full speed-mismatch on 33 frames, first at 458",
+          "full opposite-direction on 5 frames, first at 493",
+          "full extra-motion on 5 frames, first at 501",
+          "Check frame 460 for a pop (0.3285 vs 0.1248)",
+          "Check frame 461 for a pop (0.2437 vs 0.1266)",
+          "Check frame 462 for a pop (0.2709 vs 0.1581)",
+          "Check frame 463 for a pop (0.2668 vs 0.1636)",
+          "Check frame 479 for a pop (0.2967 vs 0.2199)",
+          "Check frame 480 for a pop (0.3072 vs 0.2314)"
+        ],
+        "film": "tmp_out/review/cache/411-674-full-de3310a13103207c64b5934098ff4055958ece8d3268d68891762371289de6b5-final.mp4",
+        "witness": "tmp_out/review/cache/411-674-full-de3310a13103207c64b5934098ff4055958ece8d3268d68891762371289de6b5-bts.mp4",
+        "history": "tmp_out/review/411-674-full.json",
+        "padded": [
+          411,
+          674
+        ],
+        "review": {
+          "revision": "b9e77b304d13758be272e4d6afa6e210492bfadb096f11f1568f70a0e292363a",
+          "sourceAndStaging": "441–643, held inversion at 444, pan back to bristles then rapid retreat from first bite.",
+          "modelsAndTurntables": "Four compass views of Marisa, poseable hat and skirts, broom with separate bristles.",
+          "motionAndAudio": "13.70–22.47 comparison with soundtrack and sampled slow. Hold through 457, then kick and nod.",
+          "contacts": "Probe zero from fruit grip at 444, shaft 18 mm, lip to centre 61 mm on beats.",
+          "joinsAndWitness": "Checked catch and follow with witness. Aldready moving before flip. Next core takes the turn.",
+          "independentReview": "b5af08dbbd77 reviewer saw three nips. Flagged hand and whip 14.73–16.1, merged apple and high knee at 16.53–21.4.",
+          "resolution": "Retake changes hand, sweep, seat, hat and spacing. Gap now visible between nips.",
+          "directorDecision": "accept",
+          "investigation": "453–487 weak pan fixed, no sub-.8 windows. Speed peaks 460–463 and 479–480 arise from changing gaps during pan. Small opposite motion at 493–501 and phase shifts during bob from arm lift and perspective. Stars and skirt account for low IoU at distance."
+        }
+      }
     },
     {
       "id": "tower",

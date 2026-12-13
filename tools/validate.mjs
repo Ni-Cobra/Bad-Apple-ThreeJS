@@ -4,7 +4,7 @@ import { parseArgs } from 'node:util';
 import { source, fps, frameCount, span } from './span.mjs';
 import { manifest, production, digest, hashFile, run, read, write } from './production.mjs';
 import { clip, prepare, pin } from './review.mjs';
-import { valid } from './cache.mjs';
+import { valid, renderRange } from './cache.mjs';
 import { verifyDelivery } from './build.mjs';
 import { checklist, checkEvidence, concerns, regressions, requirePredecessors, state } from './acceptance.mjs';
 
@@ -42,7 +42,11 @@ async function generate(project, entry, first, end) {
   const revision = takeId(project, entry, first, end, a, b, quality, boxes);
   const dir = `tmp_out/validation/${first}-${end}-${quality}-${revision.slice(0, 12)}`;
   fs.mkdirSync(dir, { recursive: true });
-  const record = await prepare(project, a, b, { ...opt, bts: true });
+  // A director can start the synchronized review while the independent
+  // witness camera is still rendering. Both views must finish before scoring.
+  const witness = opt.reference ? null :
+    renderRange(project, a, b, 'bts', opt.draft).then(file => ({ file }), error => ({ error }));
+  const record = await prepare(project, a, b, opt);
   console.log(`Sequence [${first}, ${end}), playback starts at frame ${a} (${a / fps}s)`);
   const prior = entry?.accepted;
   const best = !opt.draft && prior?.first === first && prior.end === end ? prior : null;
@@ -50,6 +54,10 @@ async function generate(project, entry, first, end) {
   await movie('reference', { reference: true, draft: false });
   if (!opt.reference) {
     await Promise.all([movie('comparison', {}), movie('slow', { speed: .25 })]);
+    console.log('Synchronized comparison and slow replay ready in', dir);
+    const result = await witness;
+    if (result.error) throw result.error;
+    record.bts = result.file;
     await movie('witness-diff', { bts: true, diff: true });
     const film = best?.film ?? record.best;
     if (film && film !== record.current && valid(film, b - a)) {
