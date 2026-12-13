@@ -6,6 +6,8 @@
       "first": 0,
       "end": 202,
       "interpretation": "Black fills the frame through 42. A close shoulder and hair clear the lens, rapid alternating side and full views in a pullback. Bow clears top at 116, smallest near 161. Reverse the dolly as the first arm rises.",
+      "referenceMeasurements": "At 160 the bow spans about 125 px. Its top clears the border by 19 px. The step cycle is 52 frames.",
+      "remainingDifferences": "First light opens faster than the source. Gaps between wrists and skirt are wider.",
       "dependencies": [
         "src/shots/orbit.js",
         "src/characters/reimu.js"
@@ -122,6 +124,8 @@
       "first": 202,
       "end": 441,
       "interpretation": "Reimu reaches left, lifts the apple toward her mouth, dips, then throws it up. Whip into the spinning fruit. Black on white.",
+      "referenceMeasurements": "The apple rises from (151,350) at 218 to (159,252) at 241. It returns near (265,254) at 390 and (250,146) at 411.",
+      "remainingDifferences": "The bow looks thinner in profile. The cuff swings flatter and clears earlier.",
       "dependencies": [
         "src/shots/offering.js",
         "src/characters/reimu.js",
@@ -248,6 +252,8 @@
       "first": 441,
       "end": 644,
       "interpretation": "Inversion into a descending hand, bite and turn to reveal Marisa on a broom. Pull back very quickly to the star field, then a smaller rocking motion.",
+      "referenceMeasurements": "The fruit hangs near (260,200) at 444–457. The broom spans about 230 px by 558.",
+      "remainingDifferences": "The hat and fingers have sharper edges. Fainter star trails reduce foreground overlap.",
       "dependencies": [
         "src/shots/flight.js",
         "src/characters/marisa.js",
@@ -376,6 +382,8 @@
       "first": 644,
       "end": 841,
       "interpretation": "644–666 arc to rear three quarters, favour left hand. Mansion comes in left at 658. Hold rider around (330,130) and let her bob through 747. Dive to a pinch on the stem between 750 and 771. Core centre (211,222) at 772. Fingers part at 790, roll begins after 797, half turns in 6 frames. Overtake the fall, wipe from lower left at 818 through 822. The core leaves via the upper edge, still spinning.",
+      "referenceMeasurements": "The figure holds near (330,130) through 747. The core is near (211,222) at 772. Half turns take six frames.",
+      "remainingDifferences": "The roof clears later on the push. Pinching fingers appear closer together.",
       "dependencies": [
         "src/shots/tower.js",
         "src/characters/marisa.js",
@@ -501,6 +509,8 @@
       "first": 841,
       "end": 1098,
       "interpretation": "841–854 complete the spin, head emerges on the right, two feet at left. Uncurl into floating Patchouli around x100 at 875. The sharp upper-right edge reads as a book against her left shoulder. Other arm swings across chest at 921–941, elbow left, palm up by 956. Arc from oblique to left profile. Recover down at 977, reverse up through 1006 and fold in to raise index by 1020. Wag five times, with alternating extremes near 1029, 1035, 1042, 1048, 1055, 1061, 1069, 1074 and 1082. The hand opens, overlaps Remilia and closes into a wing at 1092–1098.",
+      "referenceMeasurements": "The body reaches x100 near 875. The extended index reverses at 1029, 1035, 1042, 1048, 1055, 1061, 1069, 1074 and 1082.",
+      "remainingDifferences": "The hand leaves the face earlier. The curl into the new body uses a match cut.",
       "dependencies": [
         "src/shots/gesture.js",
         "src/shots/tower.js",
@@ -634,6 +644,8 @@
       "first": 1098,
       "end": 1274,
       "interpretation": "1098–1119 ease back, short hair, bow at right, wings undulate. Elbows low, forearms hidden. At 1166 rush around to left profile. Cup appears around x110 at 1175, fingers support it below. Extend toward viewer left, thumb at top. Let go 1217, cup tracks down and the camera passes it at 1228. Foot and handle show as the cup spins, crest near (240,56) at 1249. Hard inversion at 1263, rim gives way to negative shapes and ornamental loops.",
+      "referenceMeasurements": "Cup at x110 around 1175. Release on 1217, crest near (240,56) at 1249 and inversion at 1263.",
+      "remainingDifferences": "Earlier camera turn, lower thumb and elbow, and a faster wrist exit.",
       "dependencies": [
         "src/shots/tea.js",
         "src/characters/remilia.js",
@@ -750,6 +762,8 @@
       "first": 1274,
       "end": 1503,
       "interpretation": "1274–1290 travel with the leftmost piece of rim to (60,50). Rest falls clear by 1302. Turn every 17 frames, growing until 1322. The two apparent clock hands at 1324 become fingers, seen from above with arms spread. Rotate anticlockwise once per 20 frames. Descend from overhead at 1359, arms span 410 px at 1364. Arrive in right profile, forearms on right by 1376. Turn across the back bow, elbows close, then left profile. Raise near hand palm up from 1401 to a curled hold at (144,105) by 1423. Draw across chest at 1435 and lift upright silver prop at 1446. Tilt, whip on 1471–2 and follow it left, alone at y202 from 1480. Approach until its edge spans half the frame.",
+      "referenceMeasurements": "Rim turns about every 17 frames. The overhead figure turns every 20 frames. Arms span about 410 px at 1364.",
+      "remainingDifferences": "The pieces spread differently and the ties hang straighter. The hand leaves the frame about one frame early.",
       "dependencies": [
         "src/shots/clock.js",
         "src/shots/tea.js",
@@ -876,6 +890,8 @@
       "first": 1503,
       "end": 1739,
       "interpretation": "Match the isolated tip to a swept spar. First pendant enters at 1505. Pass the wing peak at (345,102) near 1513 and arrive on the rear figure at x322 by 1528. Seven pendants per side. Turn head 1546–1557. Orbit into profile at 1583 when wings line up in depth, come around to the front by 1594 as pendants swing out then settle. Right palm rolls open viewer left at 1599, left at 1625. Smile from 1656. Fingers curl at 1682, instant inversion 1686. Push in and tilt head into smile. Bright edge sweeps from right at 1712 and stays near y200 through the push into black.",
+      "referenceMeasurements": "Wing peak near (345,102) at 1513. Seven pendants per wing. Profile at 1583. Light edge crosses around y200 from 1712.",
+      "remainingDifferences": "Less far wing is visible in profile. Ornament motion settles at slightly different times.",
       "dependencies": [
         "src/shots/crystal.js"
       ],
@@ -993,6 +1009,8 @@
       "first": 1739,
       "end": 1915,
       "interpretation": "1739–1755 follow white curved edge to the right, hand at 1747. Youmu in left profile with bob and bow. Pull back to show two crossed scabbards, far Yuyuko at x70, wisp overhead. At 1794 lift and turn through rear, legs apart and hem rippling. Diagonal sweeps down to right at 1819, hold to 1830. Turn the prop clockwise through a full circle over 1831–1841 with a fading arc, bring it into line with the scabbard, draw the hand down until 1878. The crown of a tree streaks in from right 1880–1886, half in bloom and half bare. Push past it left into Yuyuko’s profile and loose petals by 1914.",
+      "referenceMeasurements": "The distant figure is near x70. The circular movement takes about ten frames from 1831. Branches enter over 1880–1886.",
+      "remainingDifferences": "A quicker close bough and denser twigs, especially at 1906–1910.",
       "dependencies": [
         "src/shots/garden.js",
         "src/characters/yuyuko.js"
@@ -1112,6 +1130,8 @@
       "first": 1915,
       "end": 2130,
       "interpretation": "1915–18 the profile moves in to x134. Cap crosses left to x94 at 1930 and right to x177 at 1954. The repeating 52-frame sway suggests steps. Triangular ornament comes up at 1922. A closed fan enters at x235 from the lower edge at 1964. Left wrist inferred behind it. Open from 1970 through 1983 until the crown reaches y232. Tip it back and forth every 12–13 frames, low at 1991, 2005, 2018, 2031, 2044, 2057, 2070, 2083. Turn from near frontal to bowed right profile around 2013–24. Camera advances from 2078. Fan drops out at 2094 and face exits left at 2115. One petal rolls edge-on, then opens to a two-lobed white shape centred at (234,186), pointing up-right at 2129.",
+      "referenceMeasurements": "Closed fan near x235 at 1964. Crown near y232 at 1983. Eight lows at 1991, 2005, 2018, 2031, 2044, 2057, 2070 and 2083. Petal near (234,186) at 2129.",
+      "remainingDifferences": "Squarer collar, closer hair and shoulder overlap. The petal rolls within about two frames of the source.",
       "dependencies": [
         "src/shots/petal.js",
         "src/characters/yuyuko.js",
