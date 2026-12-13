@@ -511,18 +511,18 @@
       "issues": [],
       "latest": {
         "quality": "full",
-        "revision": "9e8ac6d1e8d009ec5832f042a9ec88310084194f1831fcae059b747dbb60ca56",
-        "dir": "tmp_out/validation/841-1098-full-9e8ac6d1e8d0",
+        "revision": "0e0c8f3e351319be31feec54263c7ada8b4aacf249391a172ff46dcaf4dd697f",
+        "dir": "tmp_out/validation/841-1098-full-0e0c8f3e3513",
         "metrics": {
           "full": {
             "start": 28.033333,
             "end": 36.6,
-            "agreement": 0.931923,
-            "fg_iou": 0.7362,
-            "edge_px": 4.415693,
+            "agreement": 0.931472,
+            "fg_iou": 0.73436,
+            "edge_px": 4.412656,
             "ref_motion": 0.028451,
-            "our_motion": 0.028411,
-            "motion_error": 0.042696,
+            "our_motion": 0.028329,
+            "motion_error": 0.042926,
             "lag_frames": 0,
             "median": 0.944792,
             "below80": [],
@@ -543,8 +543,8 @@
               0.86887,
               0.87143,
               0.91363,
-              0.8926,
-              0.92549
+              0.88716,
+              0.90831
             ]
           }
         }
@@ -553,19 +553,19 @@
         "first": 841,
         "end": 1098,
         "quality": "full",
-        "revision": "9e8ac6d1e8d009ec5832f042a9ec88310084194f1831fcae059b747dbb60ca56",
-        "signature": "67ef234ff673f0bce83fafb07c09dafb6a5818c31550ad4cb4f7932504a23e5a",
-        "dir": "tmp_out/validation/841-1098-full-9e8ac6d1e8d0",
+        "revision": "0e0c8f3e351319be31feec54263c7ada8b4aacf249391a172ff46dcaf4dd697f",
+        "signature": "a2bfd6d6d126195226bfda0ca3f210ef639b2da78a2d2c539f9ba478b523f794",
+        "dir": "tmp_out/validation/841-1098-full-0e0c8f3e3513",
         "metrics": {
           "full": {
             "start": 28.033333,
             "end": 36.6,
-            "agreement": 0.931923,
-            "fg_iou": 0.7362,
-            "edge_px": 4.415693,
+            "agreement": 0.931472,
+            "fg_iou": 0.73436,
+            "edge_px": 4.412656,
             "ref_motion": 0.028451,
-            "our_motion": 0.028411,
-            "motion_error": 0.042696,
+            "our_motion": 0.028329,
+            "motion_error": 0.042926,
             "lag_frames": 0,
             "median": 0.944792,
             "below80": [],
@@ -586,8 +586,8 @@
               0.86887,
               0.87143,
               0.91363,
-              0.8926,
-              0.92549
+              0.88716,
+              0.90831
             ]
           }
         },
@@ -598,7 +598,7 @@
           "full 34.033–34.533s possible lag -2 frames",
           "full 35.033–35.533s possible lag +1 frames",
           "full 36.033–36.533s possible lag -4 frames",
-          "full speed-mismatch on 30 frames, first at 848",
+          "full speed-mismatch on 29 frames, first at 848",
           "full missing-motion on 2 frames, first at 973",
           "full opposite-direction on 11 frames, first at 1025",
           "Check frame 1059 for a pop (0.1761 vs 0.0902)",
@@ -608,24 +608,24 @@
           "Check frame 1020 for a pop (0.1019 vs 0.065)",
           "Check frame 1021 for a pop (0.0966 vs 0.0641)"
         ],
-        "film": "tmp_out/review/cache/811-1128-full-1cd66f44cc4fce11f3c42ed30343a313ccfa5ce1abe403944fa1c242bb8801fc-final.mp4",
-        "witness": "tmp_out/review/cache/811-1128-full-1cd66f44cc4fce11f3c42ed30343a313ccfa5ce1abe403944fa1c242bb8801fc-bts.mp4",
+        "film": "tmp_out/review/cache/811-1128-full-925669af8940c8a550ae34165bf5eb76ecc43c51a510cdead427a1139900a59a-final.mp4",
+        "witness": "tmp_out/review/cache/811-1128-full-925669af8940c8a550ae34165bf5eb76ecc43c51a510cdead427a1139900a59a-bts.mp4",
         "history": "tmp_out/review/811-1128-full.json",
         "padded": [
           811,
           1128
         ],
         "review": {
-          "revision": "9e8ac6d1e8d009ec5832f042a9ec88310084194f1831fcae059b747dbb60ca56",
+          "revision": "0e0c8f3e351319be31feec54263c7ada8b4aacf249391a172ff46dcaf4dd697f",
           "sourceAndStaging": "841–1097, roll into backward arc on vocal, turn with book and sweep twice before closeup of five wags.",
-          "modelsAndTurntables": "Patchouli and Remilia four compass views, pointed crescent, laced cap bows, jointed fingers, codex and membrane wings.",
-          "motionAndAudio": "27.03–37.6 samples at 1x with music and .25x plus frame runs. Repeated wag accents across circling vocal phrase.",
+          "modelsAndTurntables": "Patchouli and Remilia four compass views, pointed crescent, laced cap bows, jointed fingers, codex and membrane wings. Checked rear entrance and four more angles.",
+          "motionAndAudio": "27.03–37.6 samples at 1x with music and .25x plus frame runs. Repeated wag accents across circling vocal phrase. Replayed final nine frames with handles against best.",
           "contacts": "Palm centre (78,−80,61) mm in book coordinates through turn, 19.5 mm off cover. Index forward of face, both feet airborne.",
           "joinsAndWitness": "Witness and frame inspection of rolling match cut at 854 and simultaneous figures from 1090. Tea owns exit.",
           "independentReview": "42f548565cd7 reviewer found stiff uncurl 28.43, missing pass 30.83, suppressed accent 32.77–34.13, late thumb at 36.3.",
-          "resolution": "Retake arcs back, reveals shoes, rolls book with chest and turns obliquely to read. Wrist clears book, cuff rolls later and hand follows chin. Compared 855–1096 directly.",
+          "resolution": "Retake arcs back, reveals shoes, rolls book with chest and turns obliquely to read. Wrist clears book, cuff rolls later and hand follows chin. Compared 855–1096 directly. Rear angle allows concealed cup.",
           "directorDecision": "accept",
-          "investigation": "Differences in roll rate 848–874, lower swing through 973, elbow recovery 1020–25, sharper hair exit at 1057–61 and wing entry 1094. Matched vocal accents, retained distinct knuckles."
+          "investigation": "Differences in roll rate 848–874, lower swing through 973, elbow recovery 1020–25, sharper hair exit at 1057–61 and wing entry 1094. Matched vocal accents, retained distinct knuckles. Mean cost .00045 from new wing timing accepted for depth continuity."
         }
       }
     },
@@ -633,7 +633,7 @@
       "id": "tea",
       "first": 1098,
       "end": 1274,
-      "interpretation": "The fingers resolve into Remilia with bat wings. She turns to profile, extends a teacup and lets it drop. The cup turns toward us.",
+      "interpretation": "1098–1119 ease back, short hair, bow at right, wings undulate. Elbows low, forearms hidden. At 1166 rush around to left profile. Cup appears around x110 at 1175, fingers support it below. Extend toward viewer left, thumb at top. Let go 1217, cup tracks down and the camera passes it at 1228. Foot and handle show as the cup spins, crest near (240,56) at 1249. Hard inversion at 1263, rim gives way to negative shapes and ornamental loops.",
       "dependencies": [
         "src/shots/tea.js",
         "src/characters/remilia.js"
