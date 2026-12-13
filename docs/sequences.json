@@ -375,12 +375,126 @@
       "id": "tower",
       "first": 644,
       "end": 841,
-      "interpretation": "Star trails whip past a distant mansion. Rider banks away and fills the view. Hand opens and the core tumbles away to another inversion.",
+      "interpretation": "644–666 arc to rear three quarters, favour left hand. Mansion comes in left at 658. Hold rider around (330,130) and let her bob through 747. Dive to a pinch on the stem between 750 and 771. Core centre (211,222) at 772. Fingers part at 790, roll begins after 797, half turns in 6 frames. Overtake the fall, wipe from lower left at 818 through 822. The core leaves via the upper edge, still spinning.",
       "dependencies": [
         "src/shots/tower.js",
-        "src/characters/marisa.js"
+        "src/characters/marisa.js",
+        "src/shots/offering.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "7cedf41c75f334453de01d75693e91b9180b4e8971956caa340b201c6d32c1f2",
+        "dir": "tmp_out/validation/644-841-full-7cedf41c75f3",
+        "metrics": {
+          "full": {
+            "start": 21.466667,
+            "end": 28.033333,
+            "agreement": 0.942616,
+            "fg_iou": 0.635907,
+            "edge_px": 3.642625,
+            "ref_motion": 0.021674,
+            "our_motion": 0.021881,
+            "motion_error": 0.026799,
+            "lag_frames": 0,
+            "median": 0.941667,
+            "below80": [],
+            "windows": [
+              0.93466,
+              0.93914,
+              0.94169,
+              0.94134,
+              0.94508,
+              0.94319,
+              0.93336,
+              0.88811,
+              0.91042,
+              0.92652,
+              0.9679,
+              0.98702,
+              0.9897,
+              0.98667
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 644,
+        "end": 841,
+        "quality": "full",
+        "revision": "7cedf41c75f334453de01d75693e91b9180b4e8971956caa340b201c6d32c1f2",
+        "signature": "c0c5eafcfd73b7991f2300fbe4c19084df759d05a22e011f4e8e5c7fe0aba0dc",
+        "dir": "tmp_out/validation/644-841-full-7cedf41c75f3",
+        "metrics": {
+          "full": {
+            "start": 21.466667,
+            "end": 28.033333,
+            "agreement": 0.942616,
+            "fg_iou": 0.635907,
+            "edge_px": 3.642625,
+            "ref_motion": 0.021674,
+            "our_motion": 0.021881,
+            "motion_error": 0.026799,
+            "lag_frames": 0,
+            "median": 0.941667,
+            "below80": [],
+            "windows": [
+              0.93466,
+              0.93914,
+              0.94169,
+              0.94134,
+              0.94508,
+              0.94319,
+              0.93336,
+              0.88811,
+              0.91042,
+              0.92652,
+              0.9679,
+              0.98702,
+              0.9897,
+              0.98667
+            ]
+          }
+        },
+        "flags": [
+          "full 21.467–21.967s low foreground overlap despite high agreement",
+          "full 21.467–21.967s possible lag +2 frames",
+          "full 21.967–22.467s possible lag -1 frames",
+          "full 23.467–23.967s possible lag +4 frames",
+          "full 24.467–24.967s check missing or extra motion",
+          "full 25.467–25.967s possible lag -1 frames",
+          "full 27.967–28.033s low foreground overlap despite high agreement",
+          "full speed-mismatch on 25 frames, first at 650",
+          "full opposite-direction on 4 frames, first at 658",
+          "full missing-motion on 1 frames, first at 786",
+          "full extra-motion on 1 frames, first at 793",
+          "Check frame 756 for a pop (0.0822 vs 0.0367)",
+          "Check frame 759 for a pop (0.0812 vs 0.0387)",
+          "Check frame 760 for a pop (0.0883 vs 0.0468)",
+          "Check frame 757 for a pop (0.0718 vs 0.0318)",
+          "Check frame 758 for a pop (0.0685 vs 0.0339)",
+          "Check frame 755 for a pop (0.0716 vs 0.0424)"
+        ],
+        "film": "tmp_out/review/cache/614-871-full-6d3dfd170342c788a09e854b66ecbade52d2a7fae6213f558a05d484bb61096c-final.mp4",
+        "witness": "tmp_out/review/cache/614-871-full-6d3dfd170342c788a09e854b66ecbade52d2a7fae6213f558a05d484bb61096c-bts.mp4",
+        "history": "tmp_out/review/614-871-full.json",
+        "padded": [
+          614,
+          871
+        ],
+        "review": {
+          "revision": "7cedf41c75f334453de01d75693e91b9180b4e8971956caa340b201c6d32c1f2",
+          "sourceAndStaging": "644–840, bank to rear, cross topped mansion, plunge into pinched core and release at 789.",
+          "modelsAndTurntables": "Marisa four views in flight. Three dimensional towers, roof, spindle core and streaks checked during arc.",
+          "motionAndAudio": "20.47–29.03 sampled with music and slow, hold and diagonal reversal on pickup.",
+          "contacts": "Shaft 18 mm throughout. Index and thumb 6/7 mm from stem at 789, 36/61 at 791.",
+          "joinsAndWitness": "643 to 644 camera (9.04,2.348,11.716) to (9.032,2.351,11.774). Witness checked through falling core.",
+          "independentReview": "c19353e625e4 reviewer saw early display 23.05, weak grip and intrusion at 25.55–26.55 and 26.67–26.83.",
+          "resolution": "Tucked core, increased flexion, clarified roof, bob and arm. Compared retake at 651–803. Edge flash gone, mean +.0097.",
+          "directorDecision": "accept",
+          "investigation": "Shorter travel to bristles around 650 and late castle entry affect overlap. Differences at 755–760 come from late roof exit and projecting broom. Slightly sharper wrist recovery 793. Shape of spinning stem differs at 840."
+        }
+      }
     },
     {
       "id": "gesture",

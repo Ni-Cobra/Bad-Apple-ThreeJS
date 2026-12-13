@@ -30,15 +30,28 @@ export async function renderRange(project, first, end, view, draft = false, fres
     // Split the review handles at shot boundaries so the verified core
     // can also be used by the final assembly, without a second encode.
     const cuts = project.plan.sequences.map(s => s.end).filter(n => n > first && n < end);
+    // On multicore workstations split long cores among independent browsers.
+    // Keep this optional to avoid overloading a laptop or a single GPU.
+    const jobs = Math.min(4, Math.floor(Number(process.env.BA_JOBS) || 1));
+    const parallel = jobs > 1 && end - first >= 120 && !cuts.length;
+    if (parallel) {
+      for (let i = 1; i < jobs; i++) cuts.push(first + Math.floor((end - first) * i / jobs));
+    }
     if (!draft && cuts.length) {
       let a = first;
       const lines = [];
       const us = n => Math.round(n * 1e6 / fps);
+      const ranges = [];
       for (const b of [...cuts, end]) {
-        const part = await renderRange(project, a, b, view, draft, fresh);
-        lines.push(`file '${basename(part)}'\nduration ${(us(b) - us(a)) / 1e6}\n`);
+        ranges.push([a, b]);
         a = b;
       }
+      const segment = async ([lo, hi]) => {
+        const part = await renderRange(project, lo, hi, view, draft, fresh);
+        return `file '${basename(part)}'\nduration ${(us(hi) - us(lo)) / 1e6}\n`;
+      };
+      if (parallel) lines.push(...await Promise.all(ranges.map(segment)));
+      else for (const range of ranges) lines.push(await segment(range));
       const list = temp + '.ffconcat';
       fs.writeFileSync(list, lines.join(''));
       try {

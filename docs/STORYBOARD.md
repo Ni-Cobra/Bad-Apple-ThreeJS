@@ -45,3 +45,6 @@ Choose the left hand from a +X view, so her local +Z projects left. Tilt the wri
 The shaft and rider cross the top. Freeze from the hard negative at 444 through 457, centre of hanging fruit about (260,200). Pan along to bristle tips (469), reverse to find the raised apple (480–488), flex elbow toward face (505–513). Hat flops backward. The camera races out until the broom spans about 230 pixels by 558, then holds a rolling profile against the stars. Sky staging follows the actual catch around (0.155,1.4,1.55), heading along +Z from the shrine. This supersedes the initial isolated sky location.
 
 The hand closes over the whole apple at (0.131,1.372,1.638). Left hand holds it while right braces at 0.335 m along the shaft. Lip contacts around 506–514, 577–584 and 641–647, with actual separation on the intervening beats. The return by 644 begins the turn. Carry the flight path toward +Z and stage the house ahead.
+
+### Tower
+644–666 arc to rear three quarters, favour left hand. Mansion comes in left at 658. Hold rider around (330,130) and let her bob through 747. Dive to a pinch on the stem between 750 and 771. Core centre (211,222) at 772. Fingers part at 790, roll begins after 797, half turns in 6 frames. Overtake the fall, wipe from lower left at 818 through 822. The core leaves via the upper edge, still spinning.
