@@ -384,8 +384,8 @@
       "issues": [],
       "latest": {
         "quality": "full",
-        "revision": "7cedf41c75f334453de01d75693e91b9180b4e8971956caa340b201c6d32c1f2",
-        "dir": "tmp_out/validation/644-841-full-7cedf41c75f3",
+        "revision": "8bfef83859d6389228fb87ee40cbcef4b97343732459a5d76cbbc1e8538b433b",
+        "dir": "tmp_out/validation/644-841-full-8bfef83859d6",
         "metrics": {
           "full": {
             "start": 21.466667,
@@ -422,9 +422,9 @@
         "first": 644,
         "end": 841,
         "quality": "full",
-        "revision": "7cedf41c75f334453de01d75693e91b9180b4e8971956caa340b201c6d32c1f2",
-        "signature": "c0c5eafcfd73b7991f2300fbe4c19084df759d05a22e011f4e8e5c7fe0aba0dc",
-        "dir": "tmp_out/validation/644-841-full-7cedf41c75f3",
+        "revision": "8bfef83859d6389228fb87ee40cbcef4b97343732459a5d76cbbc1e8538b433b",
+        "signature": "0db257cbdd240ec080c5cf492f1114c0711e4afc16938bf5500c899a310f5ebe",
+        "dir": "tmp_out/validation/644-841-full-8bfef83859d6",
         "metrics": {
           "full": {
             "start": 21.466667,
@@ -475,24 +475,24 @@
           "Check frame 758 for a pop (0.0685 vs 0.0339)",
           "Check frame 755 for a pop (0.0716 vs 0.0424)"
         ],
-        "film": "tmp_out/review/cache/614-871-full-6d3dfd170342c788a09e854b66ecbade52d2a7fae6213f558a05d484bb61096c-final.mp4",
-        "witness": "tmp_out/review/cache/614-871-full-6d3dfd170342c788a09e854b66ecbade52d2a7fae6213f558a05d484bb61096c-bts.mp4",
+        "film": "tmp_out/review/cache/614-871-full-1663bf10d819b5f1bfe0af9390ed335074376801bf8f0f390a097cd7e502ce5e-final.mp4",
+        "witness": "tmp_out/review/cache/614-871-full-1663bf10d819b5f1bfe0af9390ed335074376801bf8f0f390a097cd7e502ce5e-bts.mp4",
         "history": "tmp_out/review/614-871-full.json",
         "padded": [
           614,
           871
         ],
         "review": {
-          "revision": "7cedf41c75f334453de01d75693e91b9180b4e8971956caa340b201c6d32c1f2",
+          "revision": "8bfef83859d6389228fb87ee40cbcef4b97343732459a5d76cbbc1e8538b433b",
           "sourceAndStaging": "644–840, bank to rear, cross topped mansion, plunge into pinched core and release at 789.",
           "modelsAndTurntables": "Marisa four views in flight. Three dimensional towers, roof, spindle core and streaks checked during arc.",
           "motionAndAudio": "20.47–29.03 sampled with music and slow, hold and diagonal reversal on pickup.",
           "contacts": "Shaft 18 mm throughout. Index and thumb 6/7 mm from stem at 789, 36/61 at 791.",
-          "joinsAndWitness": "643 to 644 camera (9.04,2.348,11.716) to (9.032,2.351,11.774). Witness checked through falling core.",
+          "joinsAndWitness": "643 to 644 camera (9.04,2.348,11.716) to (9.032,2.351,11.774). Witness checked through falling core. The outgoing handle now includes the fully staged handoff to Patchouli at 853–854.",
           "independentReview": "c19353e625e4 reviewer saw early display 23.05, weak grip and intrusion at 25.55–26.55 and 26.67–26.83.",
-          "resolution": "Tucked core, increased flexion, clarified roof, bob and arm. Compared retake at 651–803. Edge flash gone, mean +.0097.",
+          "resolution": "Tucked core, increased flexion, clarified roof, bob and arm. Compared retake at 651–803. Edge flash gone, mean +.0097. Rechecked after flight and offering edits. No change through frame 840.",
           "directorDecision": "accept",
-          "investigation": "Shorter travel to bristles around 650 and late castle entry affect overlap. Differences at 755–760 come from late roof exit and projecting broom. Slightly sharper wrist recovery 793. Shape of spinning stem differs at 840."
+          "investigation": "Shorter travel to bristles around 650 and late castle entry affect overlap. Differences at 755–760 come from late roof exit and projecting broom. Slightly sharper wrist recovery 793. Shape of spinning stem differs at 840. See integration recheck in STATUS."
         }
       }
     },
