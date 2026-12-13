@@ -642,8 +642,8 @@
       "issues": [],
       "latest": {
         "quality": "full",
-        "revision": "bf94db2418a5060613ae32bc9c9d5d3a2d8f8cf4e3237520820e8a262f58e8a3",
-        "dir": "tmp_out/validation/1098-1274-full-bf94db2418a5",
+        "revision": "1bb6bd39b937b8ef0166e921d803a22502fdd13a8c00b9efb9def49c781c2e2b",
+        "dir": "tmp_out/validation/1098-1274-full-1bb6bd39b937",
         "metrics": {
           "full": {
             "start": 36.6,
@@ -678,9 +678,9 @@
         "first": 1098,
         "end": 1274,
         "quality": "full",
-        "revision": "bf94db2418a5060613ae32bc9c9d5d3a2d8f8cf4e3237520820e8a262f58e8a3",
-        "signature": "4e7829361c6300ee5072653f695f8f687a01abc2fb530fefef3505fe5fb04702",
-        "dir": "tmp_out/validation/1098-1274-full-bf94db2418a5",
+        "revision": "1bb6bd39b937b8ef0166e921d803a22502fdd13a8c00b9efb9def49c781c2e2b",
+        "signature": "935350d94ea57bbb474de03543273b84a4cb6d7e4ae4f3a9642e182ba48707bd",
+        "dir": "tmp_out/validation/1098-1274-full-1bb6bd39b937",
         "metrics": {
           "full": {
             "start": 36.6,
@@ -717,31 +717,31 @@
           "full opposite-direction on 12 frames, first at 1159",
           "full speed-mismatch on 11 frames, first at 1168",
           "full extra-motion on 1 frames, first at 1208",
-          "Check frame 1274 for a pop (0.1005 vs 0.0233)",
           "Check frame 1101 for a pop (0.1351 vs 0.0712)",
           "Check frame 1181 for a pop (0.0966 vs 0.0442)",
           "Check frame 1224 for a pop (0.1536 vs 0.1107)",
           "Check frame 1102 for a pop (0.114 vs 0.0718)",
-          "Check frame 1180 for a pop (0.081 vs 0.0389)"
+          "Check frame 1180 for a pop (0.081 vs 0.0389)",
+          "Check frame 1182 for a pop (0.0892 vs 0.0501)"
         ],
-        "film": "tmp_out/review/cache/1068-1304-full-bc2fa698dcae7712dc13670bf532e9998279d454bcbed8500c2d5ac220f32476-final.mp4",
-        "witness": "tmp_out/review/cache/1068-1304-full-bc2fa698dcae7712dc13670bf532e9998279d454bcbed8500c2d5ac220f32476-bts.mp4",
+        "film": "tmp_out/review/cache/1068-1304-full-c2c82d25f26f842bb7a1742fddcf98a2b65d33ff4e408870d17b72f8ef28d01b-final.mp4",
+        "witness": "tmp_out/review/cache/1068-1304-full-c2c82d25f26f842bb7a1742fddcf98a2b65d33ff4e408870d17b72f8ef28d01b-bts.mp4",
         "history": "tmp_out/review/1068-1304-full.json",
         "padded": [
           1068,
           1304
         ],
         "review": {
-          "revision": "bf94db2418a5060613ae32bc9c9d5d3a2d8f8cf4e3237520820e8a262f58e8a3",
+          "revision": "1bb6bd39b937b8ef0166e921d803a22502fdd13a8c00b9efb9def49c781c2e2b",
           "sourceAndStaging": "1098–1273, pull back then arc from the rear round her left side. Release 1216, chase, negative at 1263.",
           "modelsAndTurntables": "Four-sided Remilia with articulated wing mounts, separate hollow footed ceramic segments and handle.",
           "motionAndAudio": "35.6–43.47 audio and sampled slow. Gentle beat and wrist opening at phrase end.",
           "contacts": "Grip error zero until release, separation 35 mm then 107 mm after 1 and 3 frames.",
-          "joinsAndWitness": "Witness and frame comparisons show the overlap, catch-up dolly and negative reveal. Next core continues the shard.",
+          "joinsAndWitness": "Witness and frame comparisons show the overlap, catch-up dolly and negative reveal. Next core continues the shard. The revised handle at 1274–1303 now follows the departing rim.",
           "independentReview": "a4716ecddd66 independent read confirmed rear view. Critique of 36.57 hand change, damped sway, stiff digits 40.45 and missing rim flip 42.27.",
-          "resolution": "Kept hand through 1099, refined elbows, fingers, chin, first shard and rounded cup. Compared 1098–1273 on both passes.",
+          "resolution": "Kept hand through 1099, refined elbows, fingers, chin, first shard and rounded cup. Compared 1098–1273 on both passes. Verified all 206 frames of the incoming handle and performance against the approved take.",
           "directorDecision": "accept",
-          "investigation": "Motion differences at 1101–2 and 1159–81 mainly wing angle and earlier arc. Wrist still clears faster at 1224. Small loss on still holds retained for visible performance. 1274 first provisional outgoing frame."
+          "investigation": "Motion differences at 1101–2 and 1159–81 mainly wing angle and earlier arc. Wrist still clears faster at 1224. Small loss on still holds retained for visible performance. Clock now picks up the leading piece at 1274. See integration recheck in STATUS."
         }
       }
     },
