@@ -95,3 +95,5 @@ For offering, carried the last stride, both pole directions, right wrist, hair a
 For flight, changed the shared vertical approach of rider and broom in 441–443. The top edge now persists through the hand entry. In the 439–444 comparison against b9e77b304d13 there is still a diagonal loose tie beside it. The grip approaches from 218 mm to 147, 50 and zero at 444, with no change in inversion, hold or bite. Compared the bristle pan, bite and exit again. No rolling or regression alerts.
 
 Tower 8bfef83859d6 compared with 7cedf41c75f3. Decoded film and witness frames match exactly from 614 to 840, including the bank, pinch and release. Only the 30 outgoing frames changed, now showing the completed spin into Patchouli. Rechecked the synchronized and slow views. Agreement .942616, no change in foreground, motion or edge metrics.
+
+Gesture 18d1385017a2 compared with b0b6e9d643b4. Both views match at 811–1097 with identical metrics including the .931457 mean. Frame 1098 now keeps the rounded hand in front of the wing as intended in tea. Checked the book arm, second reach, vocal entry, finger and overlap again. The wrist still clears the cheek a little early.
