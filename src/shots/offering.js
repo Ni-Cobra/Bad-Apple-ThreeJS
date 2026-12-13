@@ -48,18 +48,30 @@ function play(f, n) {
     leftPole: [.56, -1, -.11], leftCurl: .76 * (1 - smooth(prog(n, 356, 359))),
     right: [-.196, .739, .036], rightFoot: [-.092, .077, .074], leftFoot: [.092, .077, -.096],
   };
-  actor.pose(pose);
-  const centre = v(0, 1.73, z);
-  frame(f, centre, x, y, ppm, yaw, 0, 0, 23);
   if (k < 1) {
-
+    // Carry the last stride through the turn. Interpolate targets and poles
+    // before solving the arms, so both elbows keep their incoming velocity.
     walk(f, n);
-    frame(f, centre, x, y, ppm, yaw, 0, 0, 23);
-    const hand = actor.left.wrist;
-    const pos = hand.position.clone(), q = hand.quaternion.clone();
-    actor.pose({ ...pose, left: pos.lerp(v(wx, wy, wz), k).toArray(), gaze: [nod(n), -6 * (1 - k), 0] });
-    hand.quaternion.slerp(q, 1 - k);
+    const ease = smooth(prog(n, 201.5, 212));
+    const angles = object => object.rotation.toArray().slice(0, 3).map(x => x / D);
+    const blend = (from, to, w = ease) => from.map((x, i) => x + (to[i] - x) * w);
+    pose.shift = blend(actor.body.position.toArray(), [0, 0, 0]);
+    pose.left = blend(actor.left.wrist.position.toArray(), pose.left, k);
+    pose.right = blend(actor.right.wrist.position.toArray(), pose.right);
+    pose.leftHand = blend(angles(actor.left.wrist), pose.leftHand, k);
+    pose.leftPole = blend([.45, -.48, -1], pose.leftPole);
+    pose.back = blend(angles(actor.spine), pose.back);
+    pose.hair = blend(angles(actor.hair), pose.hair);
+    pose.gaze = blend(angles(actor.head), pose.gaze);
+    pose.skirt = blend(angles(actor.skirt), [0, 0, 0]);
+    pose.tilt = actor.ribbon.rotation.z / D * (1 - ease);
+    for (const side of ['left', 'right']) {
+      const foot = actor[side].foot.position.clone().add(actor.body.position);
+      pose[side + 'Foot'] = blend(foot.toArray(), pose[side + 'Foot']);
+    }
   }
+  actor.pose(pose);
+  frame(f, v(0, 1.73, z), x, y, ppm, yaw, 0, 0, 23);
   const wrist = actor.left.wrist;
   f.tresses.visible = true;
   f.tresses.position.copy(world(actor.head));
@@ -69,7 +81,7 @@ function play(f, n) {
   const sleeve = f.drape;
   sleeve.visible = n < 364.5;
   sleeve.position.copy(world(actor.left.lower)).lerp(world(wrist), .645 - .145 * smooth(prog(n, 348, 355)));
-  sleeve.scale.set(1, .2 + .8 * k, 1);
+  sleeve.scale.set(.01 + .99 * k, .2 + .8 * k, .01 + .99 * k);
   sleeve.rotation.x = (angle + 90) * .003 + smooth(prog(n, 356, 361)) * -.5;
   const apple = f.apple;
   apple.visible = true;
@@ -102,6 +114,7 @@ export const scene = {
     actor.style = p => {
       base(p);
       const lift = p.lift ?? 0;
+      for (const arm of [actor.left, actor.right]) arm.cuff.scale.y = 1 - .28 * lift;
       actor.ribbon.rotation.x = lift * .74;
       actor.ribbon.rotation.y = lift * .14;
       actor.ribbon.position.set(0, .207 + lift * .058, -.149 + lift * .118);

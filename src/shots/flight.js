@@ -20,8 +20,9 @@ export function ride(f, n) {
   f.apple.rotation.set(.33 * smooth(prog(n, 458, 495)), 0, 0);
   f.marisa.root.position.z -= (1 - k) * .348;
   f.broom.position.z -= (1 - k) * .348;
-  f.marisa.root.position.y += f.apple.position.y - pos.y + .03 * (1 - k);
-  f.broom.position.y += f.apple.position.y - pos.y + .03 * (1 - k);
+  const descend = f.apple.position.y - pos.y - .012 * (1 - k);
+  f.marisa.root.position.y += descend;
+  f.broom.position.y += descend;
   const [x, y, ppm] = dolly(n);
   frame(f, f.apple.position, x, y, ppm, 90, 0, 0, 23);
 }
