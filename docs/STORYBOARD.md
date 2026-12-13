@@ -56,3 +56,5 @@ The camera overtakes the core at (1.263,−1.82,22.264). Roll into a match cut a
 
 ### Tea
 1098–1119 ease back, short hair, bow at right, wings undulate. Elbows low, forearms hidden. At 1166 rush around to left profile. Cup appears around x110 at 1175, fingers support it below. Extend toward viewer left, thumb at top. Let go 1217, cup tracks down and the camera passes it at 1228. Foot and handle show as the cup spins, crest near (240,56) at 1249. Hard inversion at 1263, rim gives way to negative shapes and ornamental loops.
+
+For tea use the rear-facing mark from the gesture revision. World camera starts (20.679,2.660,.640). The nearer left hand carries the ceramic bowl by its side. Chase toward −X and down as the handle rotates out. Seven curved wall pieces, a handle and a foot separate after the flip at frame 1263. At 1273 the cup reaches (17.006,−8.038,.187).
