@@ -49,8 +49,7 @@ async function generate(project, entry, first, end) {
   const movie = (name, settings) => clip(record, { draft: opt.draft, ...settings, output: dir + '/' + name + '.mp4' });
   await movie('reference', { reference: true, draft: false });
   if (!opt.reference) {
-    await movie('comparison', {});
-    await movie('slow', { speed: .25 });
+    await Promise.all([movie('comparison', {}), movie('slow', { speed: .25 })]);
     await movie('witness-diff', { bts: true, diff: true });
     const film = best?.film ?? record.best;
     if (film && film !== record.current && valid(film, b - a)) {

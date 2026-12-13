@@ -124,9 +124,124 @@
       "interpretation": "Reimu reaches left, lifts the apple toward her mouth, dips, then throws it up. Whip into the spinning fruit. Black on white.",
       "dependencies": [
         "src/shots/offering.js",
-        "src/characters/reimu.js"
+        "src/characters/reimu.js",
+        "src/shots/orbit.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "c8f1aca0fda063a32d07ce96c9e52e53e738b858182355f6ed3ebbc21ff507f4",
+        "dir": "tmp_out/validation/202-441-full-c8f1aca0fda0",
+        "metrics": {
+          "full": {
+            "start": 6.733333,
+            "end": 14.7,
+            "agreement": 0.93228,
+            "fg_iou": 0.782501,
+            "edge_px": 4.577447,
+            "ref_motion": 0.021541,
+            "our_motion": 0.021026,
+            "motion_error": 0.032149,
+            "lag_frames": 0,
+            "median": 0.922552,
+            "below80": [],
+            "windows": [
+              0.91316,
+              0.91914,
+              0.9313,
+              0.91938,
+              0.90714,
+              0.91131,
+              0.92031,
+              0.89684,
+              0.88448,
+              0.92308,
+              0.86884,
+              0.99203,
+              0.98804,
+              0.98714,
+              0.98867,
+              0.96801
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 202,
+        "end": 441,
+        "quality": "full",
+        "revision": "c8f1aca0fda063a32d07ce96c9e52e53e738b858182355f6ed3ebbc21ff507f4",
+        "signature": "796403fae3636809997ce687d5a9a02b0ac67cc6a95059d48d677b5cd49f83bc",
+        "dir": "tmp_out/validation/202-441-full-c8f1aca0fda0",
+        "metrics": {
+          "full": {
+            "start": 6.733333,
+            "end": 14.7,
+            "agreement": 0.93228,
+            "fg_iou": 0.782501,
+            "edge_px": 4.577447,
+            "ref_motion": 0.021541,
+            "our_motion": 0.021026,
+            "motion_error": 0.032149,
+            "lag_frames": 0,
+            "median": 0.922552,
+            "below80": [],
+            "windows": [
+              0.91316,
+              0.91914,
+              0.9313,
+              0.91938,
+              0.90714,
+              0.91131,
+              0.92031,
+              0.89684,
+              0.88448,
+              0.92308,
+              0.86884,
+              0.99203,
+              0.98804,
+              0.98714,
+              0.98867,
+              0.96801
+            ]
+          }
+        },
+        "flags": [
+          "full 7.233–7.733s possible lag +1 frames",
+          "full 8.233–8.733s possible lag -4 frames",
+          "full 9.233–9.733s possible lag +4 frames",
+          "full 10.233–10.733s possible lag +4 frames",
+          "full 10.733–11.233s possible lag -1 frames",
+          "full opposite-direction on 10 frames, first at 219",
+          "full speed-mismatch on 11 frames, first at 323",
+          "full extra-motion on 2 frames, first at 393",
+          "Check frame 441 for a pop (0.1579 vs 0.0805)",
+          "Check frame 362 for a pop (0.2165 vs 0.149)",
+          "Check frame 438 for a pop (0.0396 vs 0.0056)",
+          "Check frame 439 for a pop (0.0447 vs 0.0122)",
+          "Check frame 327 for a pop (0.046 vs 0.0144)",
+          "Check frame 328 for a pop (0.0474 vs 0.0177)"
+        ],
+        "film": "tmp_out/review/cache/172-471-full-8bbef439b969820358902b5604bd5b9a3d766844e6acada2b78dadf11aea6153-final.mp4",
+        "witness": "tmp_out/review/cache/172-471-full-8bbef439b969820358902b5604bd5b9a3d766844e6acada2b78dadf11aea6153-bts.mp4",
+        "history": "tmp_out/review/172-471-full.json",
+        "padded": [
+          172,
+          471
+        ],
+        "review": {
+          "revision": "c8f1aca0fda063a32d07ce96c9e52e53e738b858182355f6ed3ebbc21ff507f4",
+          "sourceAndStaging": "202–440, left hand cup, pause short of mouth and dip, 357 release, follow in white-out.",
+          "modelsAndTurntables": "Reimu four sides from orbit, extra swinging locks and lobed lathed apple checked in profile and flight.",
+          "motionAndAudio": "Sampled 1x with music and .25x 5.73–15.70, lift tracks drum roll, toss on build.",
+          "contacts": "Palm residual zero until 357, +115 mm at 11.933 s.",
+          "joinsAndWitness": "Retimed arc from 201, new shaft enters high from 436. Witness and diff sampled with full-rate release.",
+          "independentReview": "Independent critique of f5095475 flagged 7.15 turn compression, 7.4–11.9 locks and sleeve, premature 11.93 exit, unclear spin and missing shaft.",
+          "resolution": "Rebuilt turn, cloth, neck and stem tumble. Initial window .85158 to .91316. Face and wrist angles remain stylized.",
+          "directorDecision": "accept",
+          "investigation": "Lag signs change through hold, dip speed differs 327–8, cuff swings flatter and clears faster 362. Shaft enters a few frames early and lower at 438, 441 belongs to next cut."
+        }
+      }
     },
     {
       "id": "flight",
