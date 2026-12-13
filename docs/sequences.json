@@ -992,12 +992,120 @@
       "id": "garden",
       "first": 1739,
       "end": 1915,
-      "interpretation": "The bright edge pulls back into Youmu and her trailing spirit. Sword arc and scatter, pass the tree in blossom toward the second figure.",
+      "interpretation": "1739–1755 follow white curved edge to the right, hand at 1747. Youmu in left profile with bob and bow. Pull back to show two crossed scabbards, far Yuyuko at x70, wisp overhead. At 1794 lift and turn through rear, legs apart and hem rippling. Diagonal sweeps down to right at 1819, hold to 1830. Turn the prop clockwise through a full circle over 1831–1841 with a fading arc, bring it into line with the scabbard, draw the hand down until 1878. The crown of a tree streaks in from right 1880–1886, half in bloom and half bare. Push past it left into Yuyuko’s profile and loose petals by 1914.",
       "dependencies": [
         "src/shots/garden.js",
         "src/characters/yuyuko.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "e1b4944bf2b2782c444b9b9aa19a254ae5b3c71a26dcc3ec60259dae0eb64f26",
+        "dir": "tmp_out/validation/1739-1915-full-e1b4944bf2b2",
+        "metrics": {
+          "full": {
+            "start": 57.966667,
+            "end": 63.833333,
+            "agreement": 0.876874,
+            "fg_iou": 0.572482,
+            "edge_px": 3.761409,
+            "ref_motion": 0.049415,
+            "our_motion": 0.05149,
+            "motion_error": 0.079978,
+            "lag_frames": 0,
+            "median": 0.879635,
+            "below80": [],
+            "windows": [
+              0.93691,
+              0.89436,
+              0.88482,
+              0.90847,
+              0.88828,
+              0.89454,
+              0.88841,
+              0.85889,
+              0.84718,
+              0.83132,
+              0.83814,
+              0.84184
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 1739,
+        "end": 1915,
+        "quality": "full",
+        "revision": "e1b4944bf2b2782c444b9b9aa19a254ae5b3c71a26dcc3ec60259dae0eb64f26",
+        "signature": "88e9e5ddf5efd9750a343a5a4053354017bf43ebe31c1a112ea77137ae5a7943",
+        "dir": "tmp_out/validation/1739-1915-full-e1b4944bf2b2",
+        "metrics": {
+          "full": {
+            "start": 57.966667,
+            "end": 63.833333,
+            "agreement": 0.876874,
+            "fg_iou": 0.572482,
+            "edge_px": 3.761409,
+            "ref_motion": 0.049415,
+            "our_motion": 0.05149,
+            "motion_error": 0.079978,
+            "lag_frames": 0,
+            "median": 0.879635,
+            "below80": [],
+            "windows": [
+              0.93691,
+              0.89436,
+              0.88482,
+              0.90847,
+              0.88828,
+              0.89454,
+              0.88841,
+              0.85889,
+              0.84718,
+              0.83132,
+              0.83814,
+              0.84184
+            ]
+          }
+        },
+        "flags": [
+          "full 57.967–58.467s low foreground overlap despite high agreement",
+          "full 57.967–58.467s possible lag -3 frames",
+          "full 58.467–58.967s possible lag -2 frames",
+          "full 58.967–59.467s possible lag +2 frames",
+          "full 60.467–60.967s possible lag +1 frames",
+          "full 61.467–61.967s possible lag -4 frames",
+          "full missing-motion on 1 frames, first at 1743",
+          "full opposite-direction on 30 frames, first at 1744",
+          "full speed-mismatch on 41 frames, first at 1749",
+          "full extra-motion on 1 frames, first at 1788",
+          "Check frame 1881 for a pop (0.329 vs 0.1738)",
+          "Check frame 1911 for a pop (0.2665 vs 0.1263)",
+          "Check frame 1914 for a pop (0.2228 vs 0.0858)",
+          "Check frame 1882 for a pop (0.2899 vs 0.1617)",
+          "Check frame 1739 for a pop (0.113 vs 0.0209)",
+          "Check frame 1906 for a pop (0.1579 vs 0.0821)"
+        ],
+        "film": "tmp_out/review/cache/1709-1945-full-9e34d2f6daf5ba410183e8c3aa90b4ef3bd3f28d9fbb4895cb406c5eb06ae046-final.mp4",
+        "witness": "tmp_out/review/cache/1709-1945-full-9e34d2f6daf5ba410183e8c3aa90b4ef3bd3f28d9fbb4895cb406c5eb06ae046-bts.mp4",
+        "history": "tmp_out/review/1709-1945-full.json",
+        "padded": [
+          1709,
+          1945
+        ],
+        "review": {
+          "revision": "e1b4944bf2b2782c444b9b9aa19a254ae5b3c71a26dcc3ec60259dae0eb64f26",
+          "sourceAndStaging": "Match-cut edge to Youmu at 1739. Right hand high through 1794, step into rear oblique. Left hand releases at 1813. Arc 1831–41 and return to hip. Move past canopy and Yuyuko.",
+          "modelsAndTurntables": "Youmu, Yuyuko at four shaded angles each. Jointed spirit tail, two trees with branch volumes and petals.",
+          "motionAndAudio": "Sampled comparisons with audio 56.967–64.833 and quarter replay. Vocal rise on step, brief settle at 1821, clockwise fan and return.",
+          "contacts": "Zero right error through 1881. Left palm .431 m clear at 1819, zero by 1833. Two short steps then planted to 4 mm. Details in STATUS.",
+          "joinsAndWitness": "Witness and differences. Edge to edge cut at 1738.5, large bough becomes distant tree at 1881.5, twigs carry across 1910.5. Final 16 reverse seeks passed.",
+          "independentReview": "Reviewer saw rear turn, loose petal, open hand, clockwise arc and sheath. Flagged leg crossover and occluded arm at 59.42–62.60, jump at 62.67 and blur at 63.06. Confirmed fixes and requested continued branches at 63.73.",
+          "resolution": "Restaged turn, feet, hand, bow, petal, added near bough, shorter shutter and tree behind the profile. Compared three full revisions.",
+          "directorDecision": "accept",
+          "investigation": "1739–1788 small edge offset, glow and spirit path affect timing and overlap. 1819 and 1841 timed at end of swings. 1881–2 and 1906–14 fast crossings, heavier twig density and shorter shutter. No low rolling windows. See STATUS."
+        }
+      }
     },
     {
       "id": "petal",
