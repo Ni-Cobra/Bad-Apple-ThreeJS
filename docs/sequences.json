@@ -511,18 +511,18 @@
       "issues": [],
       "latest": {
         "quality": "full",
-        "revision": "0e0c8f3e351319be31feec54263c7ada8b4aacf249391a172ff46dcaf4dd697f",
-        "dir": "tmp_out/validation/841-1098-full-0e0c8f3e3513",
+        "revision": "b0b6e9d643b45c34c732befa933ebbaca322c90dcd4e8d0ac4c8c384eac655be",
+        "dir": "tmp_out/validation/841-1098-full-b0b6e9d643b4",
         "metrics": {
           "full": {
             "start": 28.033333,
             "end": 36.6,
-            "agreement": 0.931472,
-            "fg_iou": 0.73436,
-            "edge_px": 4.412656,
+            "agreement": 0.931457,
+            "fg_iou": 0.734396,
+            "edge_px": 4.422424,
             "ref_motion": 0.028451,
-            "our_motion": 0.028329,
-            "motion_error": 0.042926,
+            "our_motion": 0.028402,
+            "motion_error": 0.042978,
             "lag_frames": 0,
             "median": 0.944792,
             "below80": [],
@@ -543,8 +543,8 @@
               0.86887,
               0.87143,
               0.91363,
-              0.88716,
-              0.90831
+              0.88779,
+              0.90174
             ]
           }
         }
@@ -553,19 +553,19 @@
         "first": 841,
         "end": 1098,
         "quality": "full",
-        "revision": "0e0c8f3e351319be31feec54263c7ada8b4aacf249391a172ff46dcaf4dd697f",
-        "signature": "a2bfd6d6d126195226bfda0ca3f210ef639b2da78a2d2c539f9ba478b523f794",
-        "dir": "tmp_out/validation/841-1098-full-0e0c8f3e3513",
+        "revision": "b0b6e9d643b45c34c732befa933ebbaca322c90dcd4e8d0ac4c8c384eac655be",
+        "signature": "69387f652fe5d2bffc13817da897b634174a48cd996ac2548874a6bc932b3933",
+        "dir": "tmp_out/validation/841-1098-full-b0b6e9d643b4",
         "metrics": {
           "full": {
             "start": 28.033333,
             "end": 36.6,
-            "agreement": 0.931472,
-            "fg_iou": 0.73436,
-            "edge_px": 4.412656,
+            "agreement": 0.931457,
+            "fg_iou": 0.734396,
+            "edge_px": 4.422424,
             "ref_motion": 0.028451,
-            "our_motion": 0.028329,
-            "motion_error": 0.042926,
+            "our_motion": 0.028402,
+            "motion_error": 0.042978,
             "lag_frames": 0,
             "median": 0.944792,
             "below80": [],
@@ -586,8 +586,8 @@
               0.86887,
               0.87143,
               0.91363,
-              0.88716,
-              0.90831
+              0.88779,
+              0.90174
             ]
           }
         },
@@ -604,28 +604,28 @@
           "Check frame 1059 for a pop (0.1761 vs 0.0902)",
           "Check frame 1058 for a pop (0.1596 vs 0.0861)",
           "Check frame 1060 for a pop (0.1607 vs 0.1021)",
+          "Check frame 1098 for a pop (0.1088 vs 0.0526)",
           "Check frame 1057 for a pop (0.1276 vs 0.0789)",
-          "Check frame 1020 for a pop (0.1019 vs 0.065)",
-          "Check frame 1021 for a pop (0.0966 vs 0.0641)"
+          "Check frame 1020 for a pop (0.1019 vs 0.065)"
         ],
-        "film": "tmp_out/review/cache/811-1128-full-925669af8940c8a550ae34165bf5eb76ecc43c51a510cdead427a1139900a59a-final.mp4",
-        "witness": "tmp_out/review/cache/811-1128-full-925669af8940c8a550ae34165bf5eb76ecc43c51a510cdead427a1139900a59a-bts.mp4",
+        "film": "tmp_out/review/cache/811-1128-full-f71e1dde08932724067d52f7e5e6145fc2c350fe6667eb5e8f9099bc44972883-final.mp4",
+        "witness": "tmp_out/review/cache/811-1128-full-f71e1dde08932724067d52f7e5e6145fc2c350fe6667eb5e8f9099bc44972883-bts.mp4",
         "history": "tmp_out/review/811-1128-full.json",
         "padded": [
           811,
           1128
         ],
         "review": {
-          "revision": "0e0c8f3e351319be31feec54263c7ada8b4aacf249391a172ff46dcaf4dd697f",
+          "revision": "b0b6e9d643b45c34c732befa933ebbaca322c90dcd4e8d0ac4c8c384eac655be",
           "sourceAndStaging": "841–1097, roll into backward arc on vocal, turn with book and sweep twice before closeup of five wags.",
           "modelsAndTurntables": "Patchouli and Remilia four compass views, pointed crescent, laced cap bows, jointed fingers, codex and membrane wings. Checked rear entrance and four more angles.",
-          "motionAndAudio": "27.03–37.6 samples at 1x with music and .25x plus frame runs. Repeated wag accents across circling vocal phrase. Replayed final nine frames with handles against best.",
+          "motionAndAudio": "27.03–37.6 samples at 1x with music and .25x plus frame runs. Repeated wag accents across circling vocal phrase. Replayed final nine frames with handles against best. Reviewed changed entrance against 0e0c8f3e3513 with audio.",
           "contacts": "Palm centre (78,−80,61) mm in book coordinates through turn, 19.5 mm off cover. Index forward of face, both feet airborne.",
           "joinsAndWitness": "Witness and frame inspection of rolling match cut at 854 and simultaneous figures from 1090. Tea owns exit.",
           "independentReview": "42f548565cd7 reviewer found stiff uncurl 28.43, missing pass 30.83, suppressed accent 32.77–34.13, late thumb at 36.3.",
-          "resolution": "Retake arcs back, reveals shoes, rolls book with chest and turns obliquely to read. Wrist clears book, cuff rolls later and hand follows chin. Compared 855–1096 directly. Rear angle allows concealed cup.",
+          "resolution": "Retake arcs back, reveals shoes, rolls book with chest and turns obliquely to read. Wrist clears book, cuff rolls later and hand follows chin. Compared 855–1096 directly. Rear angle allows concealed cup. Shorter locks and stitched wings checked in the new tea handle.",
           "directorDecision": "accept",
-          "investigation": "Differences in roll rate 848–874, lower swing through 973, elbow recovery 1020–25, sharper hair exit at 1057–61 and wing entry 1094. Matched vocal accents, retained distinct knuckles. Mean cost .00045 from new wing timing accepted for depth continuity."
+          "investigation": "Differences in roll rate 848–874, lower swing through 973, elbow recovery 1020–25, sharper hair exit at 1057–61 and wing entry 1094. Matched vocal accents, retained distinct knuckles. Mean cost .00045 from new wing timing accepted for depth continuity. 1098 replaces the closed hand with the leading wing edge."
         }
       }
     },
