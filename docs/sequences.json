@@ -500,11 +500,134 @@
       "id": "gesture",
       "first": 841,
       "end": 1098,
-      "interpretation": "Spinning core becomes a hovering figure in long robes. A sweep, full turn and raised index. Travel into the hand as the other fingers close.",
+      "interpretation": "841–854 complete the spin, head emerges on the right, two feet at left. Uncurl into floating Patchouli around x100 at 875. The sharp upper-right edge reads as a book against her left shoulder. Other arm swings across chest at 921–941, elbow left, palm up by 956. Arc from oblique to left profile. Recover down at 977, reverse up through 1006 and fold in to raise index by 1020. Wag five times, with alternating extremes near 1029, 1035, 1042, 1048, 1055, 1061, 1069, 1074 and 1082. The hand opens, overlaps Remilia and closes into a wing at 1092–1098.",
       "dependencies": [
-        "src/shots/gesture.js"
+        "src/shots/gesture.js",
+        "src/shots/tower.js",
+        "src/characters/marisa.js",
+        "src/shots/offering.js",
+        "src/characters/remilia.js"
       ],
-      "issues": []
+      "issues": [],
+      "latest": {
+        "quality": "full",
+        "revision": "9e8ac6d1e8d009ec5832f042a9ec88310084194f1831fcae059b747dbb60ca56",
+        "dir": "tmp_out/validation/841-1098-full-9e8ac6d1e8d0",
+        "metrics": {
+          "full": {
+            "start": 28.033333,
+            "end": 36.6,
+            "agreement": 0.931923,
+            "fg_iou": 0.7362,
+            "edge_px": 4.415693,
+            "ref_motion": 0.028451,
+            "our_motion": 0.028411,
+            "motion_error": 0.042696,
+            "lag_frames": 0,
+            "median": 0.944792,
+            "below80": [],
+            "windows": [
+              0.97026,
+              0.97481,
+              0.97137,
+              0.96198,
+              0.96269,
+              0.96517,
+              0.95393,
+              0.93886,
+              0.94034,
+              0.92842,
+              0.94753,
+              0.91726,
+              0.86439,
+              0.86887,
+              0.87143,
+              0.91363,
+              0.8926,
+              0.92549
+            ]
+          }
+        }
+      },
+      "accepted": {
+        "first": 841,
+        "end": 1098,
+        "quality": "full",
+        "revision": "9e8ac6d1e8d009ec5832f042a9ec88310084194f1831fcae059b747dbb60ca56",
+        "signature": "67ef234ff673f0bce83fafb07c09dafb6a5818c31550ad4cb4f7932504a23e5a",
+        "dir": "tmp_out/validation/841-1098-full-9e8ac6d1e8d0",
+        "metrics": {
+          "full": {
+            "start": 28.033333,
+            "end": 36.6,
+            "agreement": 0.931923,
+            "fg_iou": 0.7362,
+            "edge_px": 4.415693,
+            "ref_motion": 0.028451,
+            "our_motion": 0.028411,
+            "motion_error": 0.042696,
+            "lag_frames": 0,
+            "median": 0.944792,
+            "below80": [],
+            "windows": [
+              0.97026,
+              0.97481,
+              0.97137,
+              0.96198,
+              0.96269,
+              0.96517,
+              0.95393,
+              0.93886,
+              0.94034,
+              0.92842,
+              0.94753,
+              0.91726,
+              0.86439,
+              0.86887,
+              0.87143,
+              0.91363,
+              0.8926,
+              0.92549
+            ]
+          }
+        },
+        "flags": [
+          "full 28.533–29.033s possible lag -1 frames",
+          "full 29.033–29.533s possible lag -1 frames",
+          "full 30.533–31.033s possible lag -1 frames",
+          "full 34.033–34.533s possible lag -2 frames",
+          "full 35.033–35.533s possible lag +1 frames",
+          "full 36.033–36.533s possible lag -4 frames",
+          "full speed-mismatch on 30 frames, first at 848",
+          "full missing-motion on 2 frames, first at 973",
+          "full opposite-direction on 11 frames, first at 1025",
+          "Check frame 1059 for a pop (0.1761 vs 0.0902)",
+          "Check frame 1058 for a pop (0.1596 vs 0.0861)",
+          "Check frame 1060 for a pop (0.1607 vs 0.1021)",
+          "Check frame 1057 for a pop (0.1276 vs 0.0789)",
+          "Check frame 1020 for a pop (0.1019 vs 0.065)",
+          "Check frame 1021 for a pop (0.0966 vs 0.0641)"
+        ],
+        "film": "tmp_out/review/cache/811-1128-full-1cd66f44cc4fce11f3c42ed30343a313ccfa5ce1abe403944fa1c242bb8801fc-final.mp4",
+        "witness": "tmp_out/review/cache/811-1128-full-1cd66f44cc4fce11f3c42ed30343a313ccfa5ce1abe403944fa1c242bb8801fc-bts.mp4",
+        "history": "tmp_out/review/811-1128-full.json",
+        "padded": [
+          811,
+          1128
+        ],
+        "review": {
+          "revision": "9e8ac6d1e8d009ec5832f042a9ec88310084194f1831fcae059b747dbb60ca56",
+          "sourceAndStaging": "841–1097, roll into backward arc on vocal, turn with book and sweep twice before closeup of five wags.",
+          "modelsAndTurntables": "Patchouli and Remilia four compass views, pointed crescent, laced cap bows, jointed fingers, codex and membrane wings.",
+          "motionAndAudio": "27.03–37.6 samples at 1x with music and .25x plus frame runs. Repeated wag accents across circling vocal phrase.",
+          "contacts": "Palm centre (78,−80,61) mm in book coordinates through turn, 19.5 mm off cover. Index forward of face, both feet airborne.",
+          "joinsAndWitness": "Witness and frame inspection of rolling match cut at 854 and simultaneous figures from 1090. Tea owns exit.",
+          "independentReview": "42f548565cd7 reviewer found stiff uncurl 28.43, missing pass 30.83, suppressed accent 32.77–34.13, late thumb at 36.3.",
+          "resolution": "Retake arcs back, reveals shoes, rolls book with chest and turns obliquely to read. Wrist clears book, cuff rolls later and hand follows chin. Compared 855–1096 directly.",
+          "directorDecision": "accept",
+          "investigation": "Differences in roll rate 848–874, lower swing through 973, elbow recovery 1020–25, sharper hair exit at 1057–61 and wing entry 1094. Matched vocal accents, retained distinct knuckles."
+        }
+      }
     },
     {
       "id": "tea",
@@ -512,7 +635,8 @@
       "end": 1274,
       "interpretation": "The fingers resolve into Remilia with bat wings. She turns to profile, extends a teacup and lets it drop. The cup turns toward us.",
       "dependencies": [
-        "src/shots/tea.js"
+        "src/shots/tea.js",
+        "src/characters/remilia.js"
       ],
       "issues": []
     },

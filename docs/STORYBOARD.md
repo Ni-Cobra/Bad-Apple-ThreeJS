@@ -48,3 +48,8 @@ The hand closes over the whole apple at (0.131,1.372,1.638). Left hand holds it 
 
 ### Tower
 644–666 arc to rear three quarters, favour left hand. Mansion comes in left at 658. Hold rider around (330,130) and let her bob through 747. Dive to a pinch on the stem between 750 and 771. Core centre (211,222) at 772. Fingers part at 790, roll begins after 797, half turns in 6 frames. Overtake the fall, wipe from lower left at 818 through 822. The core leaves via the upper edge, still spinning.
+
+### Gesture
+841–854 complete the spin, head emerges on the right, two feet at left. Uncurl into floating Patchouli around x100 at 875. The sharp upper-right edge reads as a book against her left shoulder. Other arm swings across chest at 921–941, elbow left, palm up by 956. Arc from oblique to left profile. Recover down at 977, reverse up through 1006 and fold in to raise index by 1020. Wag five times, with alternating extremes near 1029, 1035, 1042, 1048, 1055, 1061, 1069, 1074 and 1082. The hand opens, overlaps Remilia and closes into a wing at 1092–1098.
+
+The camera overtakes the core at (1.263,−1.82,22.264). Roll into a match cut at 853.5, replacing it with a curved spine. The book stays in her left hand, the right arm swings past the front. Pull the right elbow up from the hip while looking upward, then fold, tilt the head and keep the wagging index isolated against white. Remilia first appears behind the hand near (18.9,1.37,.08), facing 71°. Use this tea position in place of the proposed separate mark at x30.
