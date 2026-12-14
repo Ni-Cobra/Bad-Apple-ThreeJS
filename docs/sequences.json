@@ -1138,8 +1138,8 @@
       "issues": [],
       "latest": {
         "quality": "full",
-        "revision": "029fca039d890b70e7e100f00e6c8545281c92027370255fd4bae4802ce354a6",
-        "dir": "tmp_out/validation/1915-2130-full-029fca039d89",
+        "revision": "4ea383b6f54138450fc33fe4e6c6cf718cd96986e824d1de0056418045a2f24f",
+        "dir": "tmp_out/validation/1915-2130-full-4ea383b6f541",
         "metrics": {
           "full": {
             "start": 63.833333,
@@ -1177,9 +1177,9 @@
         "first": 1915,
         "end": 2130,
         "quality": "full",
-        "revision": "029fca039d890b70e7e100f00e6c8545281c92027370255fd4bae4802ce354a6",
-        "signature": "bda1d1a6ce5ffab93f97840904c9df4089ef6bdf76aabe0975057b614650b71a",
-        "dir": "tmp_out/validation/1915-2130-full-029fca039d89",
+        "revision": "4ea383b6f54138450fc33fe4e6c6cf718cd96986e824d1de0056418045a2f24f",
+        "signature": "a232b06b1c8d4e9c9a52e2aef1f652672f7b8d71a2a9caa83aed1788deb08def",
+        "dir": "tmp_out/validation/1915-2130-full-4ea383b6f541",
         "metrics": {
           "full": {
             "start": 63.833333,
@@ -1225,24 +1225,24 @@
           "Check frame 2069 for a pop (0.0526 vs 0.0313)",
           "Check frame 2048 for a pop (0.0336 vs 0.013)"
         ],
-        "film": "tmp_out/review/cache/1885-2160-full-e4fca532ef9fa1da735a65bb37a631f0d4c1add532313b79f567ba1da27704ae-final.mp4",
-        "witness": "tmp_out/review/cache/1885-2160-full-e4fca532ef9fa1da735a65bb37a631f0d4c1add532313b79f567ba1da27704ae-bts.mp4",
+        "film": "tmp_out/review/cache/1885-2160-full-cef2114e51e3486c49542e50313295d0a6e634322b71bbdc6096c478719936c0-final.mp4",
+        "witness": "tmp_out/review/cache/1885-2160-full-cef2114e51e3486c49542e50313295d0a6e634322b71bbdc6096c478719936c0-bts.mp4",
         "history": "tmp_out/review/1885-2160-full.json",
         "padded": [
           1885,
           2160
         ],
         "review": {
-          "revision": "029fca039d890b70e7e100f00e6c8545281c92027370255fd4bae4802ce354a6",
+          "revision": "4ea383b6f54138450fc33fe4e6c6cf718cd96986e824d1de0056418045a2f24f",
           "sourceAndStaging": "Cap width about 158 px. Front oblique with 52-frame walk. Lift fan at 1964, open 1970–83, turn into right profile 2011–26 then dolly to the petal at 2115–29.",
           "modelsAndTurntables": "Yuyuko and costumed fan turntable front, back and both sides. Pleated fan with radial ribs, folded cloth, cupped and forked petal.",
           "motionAndAudio": "Sampled comparisons with audio at 62.833–72 and quarter replay. Eight pulses with lows from 1991 to 2083, follow last roll.",
           "contacts": "Left foot held (56.031,0,−4.091) at 1915/1928/1941, right at (56.089,0,−3.789) through 1967 from 1941. Palm residual zero on 23 final probes.",
-          "joinsAndWitness": "Checked cross-tree entry in witness and paired frames. Eye changes .083 m in X at 1915 without palette shift. Exit on turning petal. No boat in scope. 55 interleaved seeks passed.",
+          "joinsAndWitness": "Checked cross-tree entry in witness and paired frames. Eye changes .083 m in X at 1915 without palette shift. Exit on turning petal. No boat in scope. 55 interleaved seeks passed. Retested through 2129 and the surrounding context.",
           "independentReview": "Reviewer saw possible rear view, closed fan and eight pulses. Flagged chin and gaze at 66.95–69.9, deep dips at 68.58 and 69.45. Confirmed timing and turn improved after retake.",
-          "resolution": "Rejected rear facing after 3D test against ornament and knot. Changed gaze, cheek, headdress, swing, pleat angle, sleeve, wind and petal phases. Direct comparisons with both preceding takes in STATUS.",
+          "resolution": "Rejected rear facing after 3D test against ornament and knot. Changed gaze, cheek, headdress, swing, pleat angle, sleeve, wind and petal phases. Direct comparisons with both preceding takes in STATUS. Revalidated after the garden camera correction. All film and witness frames match 029fca039d89 including both handles.",
           "directorDecision": "accept",
-          "investigation": "1915–16 whip and petal, then hair and shoulder overlap. At 2003, 2048 and 2068–9 fan tilt and elbow accelerate differently. 2010–13 are weakest on hair. Petal timing ±2 frames during the push. No low rolling windows."
+          "investigation": "1915–16 whip and petal, then hair and shoulder overlap. At 2003, 2048 and 2068–9 fan tilt and elbow accelerate differently. 2010–13 are weakest on hair. Petal timing ±2 frames during the push. No low rolling windows. See integration recheck in STATUS."
         }
       }
     }
