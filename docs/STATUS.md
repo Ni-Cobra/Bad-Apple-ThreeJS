@@ -1,10 +1,59 @@
 # First movement
 
-Commissioned interval [0,2130) at 30 fps. The original has 6572 frames, so use `--to 71` for assembly. Local AV1 decoding via FFmpeg and H.264 review copies. Inspections combine frame sheets, sampled video and soundtrack. The player supplies discrete frames, so continuous human playback cannot be certified.
+## Final delivery · 0:00–1:11
+
+**Mean agreement 0.92000, median 0.92474** across all 2,130 frames. Revision `bb83f31` ends on the turning petal at frame 2129. The [comparison](../deliverable/bad_apple_3d.mp4) includes the original, the Three.js camera, a shaded view of the set, the running score and the source soundtrack. The [frame scores](../deliverable/score.csv) are rounded to four decimal places. The figures here use unrounded agreement from the two video passes at 160 × 120.
+
+| Sequence | Mean | Median | Foreground IoU |
+|---|---:|---:|---:|
+| Orbit | .94668 | .93925 | .80255 |
+| Offering | .93263 | .92318 | .78344 |
+| Flight | .90759 | .91984 | .65639 |
+| Tower | .94262 | .94167 | .63591 |
+| Gesture | .93146 | .94479 | .73440 |
+| Tea | .89978 | .90458 | .68255 |
+| Clock | .94840 | .95771 | .64783 |
+| Crystal | .86845 | .86115 | .67659 |
+| Garden | .87989 | .87964 | .58074 |
+| Petal | .93388 | .93094 | .82045 |
+
+Every sequence exceeded .85 mean. The lowest rolling half second was **.800118 at frames 459–473**, during the fast pan from the catch to the broom. The spacing between the fruit, arm and bristles changes faster here. I retained the physical grip and the full excursion to the bristles. No rolling half second fell below .80. The delivery check found no regressions against the accepted sequences.
+
+### Weakest one-second intervals
+
+| Start | Mean | What differs |
+|---|---:|---|
+| 0:39 | .8305 | Remilia turns earlier. Her thumb and elbow sit lower during the cup extension. |
+| 0:17 | .8317 | The hat and skirt clear the moving arm differently during the rapid pullback. |
+| 0:15 | .8377 | The pan after the catch opens sharper gaps around the broom. |
+| 1:02 | .8381 | A close flowering bough covers Youmu faster. |
+| 0:56 | .8400 | The wrists and pendants settle differently around the inversion. |
+| 0:51 | .8457 | The ponytail and wing spread differ as the head leads the turn. |
+| 1:03 | .8547 | The bare side of the tree is denser during the move to Yuyuko. |
+| 0:52 | .8559 | Less of the far wing shows while the spars align. |
+| 0:57 | .8566 | The departing wing crosses a shorter bright sweep with less glow. |
+| 0:34 | .8666 | The index clears the face earlier and the hair moves out faster. |
+
+### Verification and review coverage
+
+The full source has 6,572 frames. The explicit endpoint limits the plan, assembly and validation to the commissioned interval [0,2130). The default validator still checks the entire source. These commands passed for this delivery.
+
+```sh
+node tools/validate.mjs --check --to 71
+BA_JOBS=3 ./make_video.sh --to 71 "First movement"
+node tools/validate.mjs --delivery --to 71
+```
+
+- The H.264 comparison is 1920 × 1080 at 30 fps. Both video and AAC audio start at zero and end at 71.000 seconds. FFmpeg decoded the entire export without error. The source and export audio correlated at .99794 across 1,704,000 mono samples at 24 kHz with no time offset applied.
+- I reviewed the 71 seconds of audio at normal speed in adjacent windows with synchronized views at 1.5 fps. I also checked every frame pair as thumbnails, the nine joins, palette changes, tree crossings and last four frames at larger scale. The thumbnail sheets through 56 s matched the second export exactly. I inspected the two updated sheets through the end again. The viewer supplies discrete images, so I could not verify uninterrupted real-time 30 fps visual playback. The sequence work included 30 fps frame runs for critical actions, slow comparisons and shaded views.
+- A fresh independent reviewer read the reference and then compared the performance for each of the ten sequences. The smaller integration corrections used those findings and direct comparisons against the accepted takes. They did not receive another independent review. The [sequence plan](sequences.json) records the source measurements, dependency lists, decisions and remaining differences.
+- Inspected all eight actors from the front, back and both sides, plus Yuyuko with the open fan. The local [cast sheet](../tmp_out/compass/cast.png) shows all 36 views. All 59 final interleaved reverse seeks matched. Six JavaScript workflow tests and seven Python metric tests passed.
+
+MP4 SHA-256 `ff7277cdbb64ecf9214574e79d4774f0f1edbaf0c3191ebd5c9027a3c213d515`.
 
 ## Production record
 
-Ten sequences planned. Survey at 2.5 fps with soundtrack through 71 seconds. Detailed take notes follow in order.
+The initial survey covered 71 seconds at 2.5 fps with sound. These notes follow production order. The integration checks at the end supersede the earlier provisional joins.
 
 ### Orbit · tests
 
